@@ -56,6 +56,7 @@ jobs:
           WSDOT_ACCESS_CODE: ${{ secrets.WSDOT_ACCESS_CODE }}
           TRIPCHECK_KEY: ${{ secrets.TRIPCHECK_KEY }}
           COTRIP_API_KEY: ${{ secrets.COTRIP_API_KEY }}
+          IDAHO511_KEY: ${{ secrets.IDAHO511_KEY }}    
         run: |
           mkdir -p _work
           # camera list first, so the maps manifest includes it
