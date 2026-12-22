@@ -303,18 +303,24 @@ def id_get(key, path):
     return d
 
 
+def id_name(a):
+    """'US-95: Sandpoint/Samuels from MP 474 to MP 486': many descriptions leave the road out."""
+    road, where = str(a.get("RoadwayName") or "").strip(), str(a.get("LocationDescription") or "").strip()
+    return where if road and road in where else ": ".join(x for x in (road, where) if x) or "Idaho road"
+
+
 def src_id(key):
     out = []
     for a in id_get(key, "v3/get/winterroads"):
         lines = a.get("EncodedPolyline") or []
         pts = [p for line in ([lines] if isinstance(lines, str) else lines) for p in polyline(line)]
-        now = [" ".join(str(first(a, *k) or "").split()) for k in
-               (("Overall Status", "OverallStatus"), ("Weather Conditions", "WeatherConditions"), ("Special Conditions", "SpecialConditions"))]
+        now = [", ".join(str(x).strip() for x in (v if isinstance(v, list) else [v]) if x) for v in (first(a, *k) for k in
+               (("Overall Status", "OverallStatus"), ("Weather Conditions", "WeatherConditions"), ("Special Conditions", "SpecialConditions")))]
         when = a.get("LastUpdated") or 0
-        if not pts or not now[0] or time.time() - when > 14 * 86400:  # a report nobody has touched in two weeks says nothing
+        if not pts or now[0].lower() in ("", "no report") or time.time() - when > 14 * 86400:  # a report nobody has touched in two weeks says nothing
             continue
         rule = now[2] if re.search(r"chain|traction", now[2], re.I) else ""
-        out.append(dict(name=str(a.get("LocationDescription") or a.get("RoadwayName") or "Idaho road")[:110], pts=pts[:: max(1, len(pts) // 40)],
+        out.append(dict(name=id_name(a)[:110], pts=pts[:: max(1, len(pts) // 40)],
                         status=" \u00b7 ".join(x for x in now if x and x != rule), chains=rule,
                         updated=time.strftime("%Y-%m-%d %H:%MZ", time.gmtime(when)), source="511 Idaho", link="https://511.idaho.gov/"))
     return out
@@ -329,7 +335,9 @@ def ev_id(key):
         pts = [(a["Latitude"], a["Longitude"])]
         if a.get("LatitudeSecondary"):
             pts.append((a["LatitudeSecondary"], a["LongitudeSecondary"]))
-        out.append(dict(name=str(a.get("RoadwayName") or "Idaho road"), pts=pts, status=text[:300], lvl=3, note="Closed",
+        road = str(a.get("RoadwayName") or "Idaho road")
+        highway = re.match(r"(I|US|SH|ID|SR)[- ]?\d", road)
+        out.append(dict(name=road, pts=pts, status=text[:300], lvl=3 if highway else 1, note="Closed" if highway else "Side road closed",
                         updated=time.strftime("%Y-%m-%d %H:%MZ", time.gmtime(a.get("LastUpdated") or 0)), source="511 Idaho", link="https://511.idaho.gov/"))
     return out
 

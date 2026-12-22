@@ -106,16 +106,19 @@ now = int(time.time())
 LINE = "_p~iF~ps|U_ulLnnqC_mqNvxq`@"
 CASES.append(("idaho line", rd.polyline(LINE), [(38.5, -120.2), (40.7, -120.95), (43.252, -126.453)]))
 FAKE = {"v3/get/winterroads": [
-            {"LocationDescription": "ID-55", "Overall Status": "Snow Covered", "Weather Conditions": None,
-             "Special Conditions": "Chains Required", "EncodedPolyline": [LINE], "LastUpdated": now},
+            {"LocationDescription": "Banks/Cascade", "RoadwayName": "ID-55", "Overall Status": "Snow Covered", "Weather Conditions": ["Cloudy", "Fog"],
+             "Special Conditions": ["Chains Required"], "EncodedPolyline": [LINE], "LastUpdated": now},
+            {"LocationDescription": "US-95", "Overall Status": "No Report", "EncodedPolyline": [LINE], "LastUpdated": now},
             {"LocationDescription": "Old report", "Overall Status": "Closed", "EncodedPolyline": [LINE], "LastUpdated": now - 30 * 86400}],
         "v2/get/event": [
             {"RoadwayName": "ID-21", "Description": "Avalanche. All lanes closed.", "IsFullClosure": True, "Latitude": 44.1, "Longitude": -115.2, "LastUpdated": now},
+            {"RoadwayName": "Thompson Pass Rd", "Description": "Closed to traffic", "IsFullClosure": True, "Latitude": 47.5, "Longitude": -115.7, "LastUpdated": now},
             {"RoadwayName": "I-84", "Description": "Shoulder work", "IsFullClosure": False, "Latitude": 43.6, "Longitude": -116.2}]}
 rd.id_get = lambda key, path: FAKE[path]
 got = rd.src_id("k")
-CASES.append(("idaho roads", [(x["name"], rd.level(x["chains"], x["status"])) for x in got], [("ID-55", (2, "Chains required"))]))
-CASES.append(("idaho closures", [(x["name"], x["lvl"]) for x in rd.ev_id("k")], [("ID-21", 3)]))
+CASES.append(("idaho roads", [(x["name"], x["status"], rd.level(x["chains"], x["status"])) for x in got],
+              [("ID-55: Banks/Cascade", "Snow Covered \u00b7 Cloudy, Fog", (2, "Chains required"))]))
+CASES.append(("idaho closures", [(x["name"], x["lvl"]) for x in rd.ev_id("k")], [("ID-21", 3), ("Thompson Pass Rd", 1)]))
 
 CASES.append(("washington road names", [rd.wa_road(x) for x in ("090", "002", "123", "SR 20")], ["I-90", "US 2", "SR 123", "SR 20"]))
 

@@ -192,7 +192,8 @@ All work is cloud-based: edit this repo from any device; nothing depends on a lo
 - Scheduled Actions runs had not fired once by 02:10 UTC on 2026-12-22. Educated guess: every
   edit to the workflow files was credited to a "claude" GitHub account. The owner edited both
   workflow files under their own account at 02:18 UTC. If schedules still don't fire, check the
-  Actions tab and keep a backup trigger in mind.
+  Actions tab and keep a backup trigger in mind. This repo was recreated at 17:03 UTC on 2026-12-22 to drop its
+  old history; the owner edited both workflow files again at 17:13 UTC.
 
 ### Next steps
 
