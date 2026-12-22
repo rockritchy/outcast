@@ -418,7 +418,7 @@ function toggleFav(id){const def=(DATA?.default_favorites||[]).includes(id);
   if(FAVS.has(id)){def?FAV_DEL.add(id):null;FAV_ADD.delete(id)}else{def?FAV_DEL.delete(id):FAV_ADD.add(id)}
   try{localStorage.setItem('outcast-favs-add',JSON.stringify([...FAV_ADD]));localStorage.setItem('outcast-favs-del',JSON.stringify([...FAV_DEL]))}catch(e){}
   calcFavs()}
-let VIEW=(()=>{try{return localStorage.getItem('outcast-view')}catch(e){return null}})();
+let VIEW=null; // which list of resorts: every visit, the logo and the Today tab start on Favorites
 // Resort groups: a region with more than one state is split by state (PNW: Oregon, Washington).
 const STATE_NAMES={OR:'Oregon',WA:'Washington',ID:'Idaho',CO:'Colorado',CA:'California',MT:'Montana',UT:'Utah'};
 function GROUPS(){
@@ -431,7 +431,6 @@ function GROUPS(){
 const groupOf=r=>GROUPS().find(x=>x.has(r));
 function RV(){
   const G=GROUPS();
-  if(VIEW==='pnw')VIEW='st-OR'; // views saved before the state split
   if(!VIEW)VIEW=FAVS.size?'fav':G[0]?.id;
   if(VIEW==='fav'){const f=DATA.resorts.filter(r=>FAVS.has(r.id));if(f.length)return f;VIEW=G[0]?.id}
   const g=G.find(x=>x.id===VIEW);if(!g){VIEW=G[0]?.id;return RV()}
@@ -1374,7 +1373,7 @@ function route(want){
   document.querySelectorAll('[data-elev]').forEach(b=>b.onclick=()=>{ELEV=b.dataset.elev;try{localStorage.setItem('snowcast-elev',ELEV)}catch(e){}const y=scrollY,x=$('#days')?.scrollLeft||0,light=!!b.closest('.light');route();scrollTo(0,y);if($('#days'))$('#days').scrollLeft=x;$(`.elev${light?'.light':':not(.light)'} [data-elev="${ELEV}"]`)?.focus({preventScroll:true})});
   document.querySelectorAll('[data-scope],[data-span]').forEach(b=>b.onclick=()=>{if(b.dataset.scope)SCOPE=b.dataset.scope;else SPAN=b.dataset.span;const y=scrollY;route('scores');scrollTo(0,y)});
   document.querySelectorAll('[data-plan]').forEach(b=>b.onclick=()=>{PLAN=b.dataset.plan;lsSet('outcast-plan',PLAN);const y=scrollY;route();scrollTo(0,y)});
-  document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{VIEW=b.dataset.view;try{localStorage.setItem('outcast-view',VIEW)}catch(e){}route(id==='cams'?'cams':'compare')});
+  document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{VIEW=b.dataset.view;route(id==='cams'?'cams':'compare')});
   document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const k=b.dataset.fav;toggleFav(k);const y=scrollY;route(k);scrollTo(0,y)});
   scrollTo(0,0);
   const t=document.querySelector('.col.today'),sc=$('#cscroll');
@@ -1384,6 +1383,7 @@ function route(want){
     dl.tabIndex=0;dl.onkeydown=e=>{if(e.key==='ArrowRight')dl.scrollBy({left:128});if(e.key==='ArrowLeft')dl.scrollBy({left:-128})}}
 }
 addEventListener('hashchange',()=>route());
+document.addEventListener('click',e=>{if(e.target.closest('a.logo,#tabs a[href="#compare"]'))VIEW=null},true);
 document.querySelector('a.logo').addEventListener('click',e=>{if(location.hash==='#compare'){e.preventDefault();route('compare')}});
 addEventListener('popstate',()=>route());
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.closest('.wxm'))return;const id=a.getAttribute('href').slice(1);e.preventDefault();if(location.hash.slice(1)!==id){try{history.pushState(null,'','#'+id)}catch(err){}}route(id)});

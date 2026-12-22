@@ -177,6 +177,8 @@ All work is cloud-based: edit this repo from any device; nothing depends on a lo
   when it answers. Bump `CACHE` in sw.js if the saved format changes. The page draws the saved forecast first.
 - Colorado cameras come from the list behind COtrip's public map (`src_co` in cams.py). It is undocumented and could
   change without notice; the build then warns and carries on.
+- Landing page (owner, 2026-12-22): every visit, the logo and the Today tab open on Favorites. The last list picked is
+  not remembered between visits.
 - Resort page order (owner, 2026-12-22): main day info, Next 10 days (with its own Base / Mid / Summit
   switch), Up the mountain, Temperature and wind, Snow summary, Next 72 hours, Snow piling up, 30 days of
   snow, Safety check, then everything else. Keep this order.
