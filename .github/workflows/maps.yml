@@ -1,0 +1,88 @@
+# Builds the weather maps (radar, observed rain, five forecast models) for each region and deploys
+# the site. Runs every hour at 50 past (off the busy top of the hour) and when you press "Run workflow". Times are in UTC.
+# The forecast (data.json) is copied from the live site so this deploy does not wipe it.
+name: Maps
+on:
+  schedule:
+    - cron: "50 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/maps/**", "config/regions.toml", "config/resorts.toml", ".github/workflows/maps.yml"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages          # same group as the forecast job: two deploys never run at once
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Season check
+        id: season
+        run: |
+          end=$(python3 -c "import tomllib;print(tomllib.load(open('config/site.toml','rb'))['season_end'])")
+          today=$(TZ=America/Los_Angeles date +%F)
+          if [[ "${{ github.event_name }}" == "schedule" && "$today" > "$end" ]]; then
+            echo "Season ended $end: skipping the scheduled build."; echo "run=false" >> $GITHUB_OUTPUT
+          else
+            echo "run=true" >> $GITHUB_OUTPUT
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.season.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        if: steps.season.outputs.run == 'true'
+        run: pip install -q omfiles numpy eccodes
+
+      - name: Build maps
+        if: steps.season.outputs.run == 'true'
+        timeout-minutes: 15
+        env:  # free road-status keys the owner approved, kept as repository secrets
+          WSDOT_ACCESS_CODE: ${{ secrets.WSDOT_ACCESS_CODE }}
+          TRIPCHECK_KEY: ${{ secrets.TRIPCHECK_KEY }}
+          COTRIP_API_KEY: ${{ secrets.COTRIP_API_KEY }}
+        run: |
+          mkdir -p _work
+          # camera list first, so the maps manifest includes it
+          cd /tmp && python3 -I "$GITHUB_WORKSPACE/src/maps/cams.py" "$GITHUB_WORKSPACE/_work" || echo "camera list failed; the Cameras tab keeps no list this hour"
+          python3 -I "$GITHUB_WORKSPACE/src/maps/roads.py" "$GITHUB_WORKSPACE/_work" || echo "road status failed this hour"
+          python3 -I "$GITHUB_WORKSPACE/src/maps/build_maps.py" "$GITHUB_WORKSPACE/_work"
+
+      - name: Assemble site
+        if: steps.season.outputs.run == 'true'
+        run: python3 -I src/assemble.py _site --maps _work/maps
+
+      - uses: actions/configure-pages@v5
+        if: steps.season.outputs.run == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.season.outputs.run == 'true'
+        with:
+          path: _site
+          retention-days: 1
+      # GitHub sometimes can't find the artifact it just stored ("No artifacts named github-pages").
+      # Wait and try once more before failing the run.
+      - id: deploy1
+        if: steps.season.outputs.run == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying the deploy
+        if: steps.season.outputs.run == 'true' && steps.deploy1.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: steps.season.outputs.run == 'true' && steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v4

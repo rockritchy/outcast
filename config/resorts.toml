@@ -1,0 +1,466 @@
+# One block per resort, in page order within each region.
+# Elevations in feet. point_ft is the 'mid' elevation the main forecast is made for.
+# Sources: official resort stats or Wikipedia infoboxes (Phase 0 table, 2026-12-21).
+# drive = [minutes, miles] from downtown Portland on dry roads with no traffic (OSRM router times divided by
+# 1.33, which matches real drives better). Visitors can set their own start on their device; it never comes here.
+# Links marked as resort home pages were not checked page by page.
+
+[[resort]]
+id = "skibowl"
+name = "Mt Hood Skibowl"
+short = "Skibowl"
+region = "pnw"
+state = "OR"
+lat = 45.302
+lon = -121.773
+base_ft = 3500
+point_ft = 4260
+summit_ft = 5027
+drive = [65, 55]
+links = { report = "https://www.skibowl.com/", cams = "https://www.skibowl.com/", roads = "https://www.tripcheck.com/", avy = "https://nwac.us/avalanche-forecast/#/mt-hood", tickets = "https://skibowl.com/tickets-passes/daily-lift-tickets/" }
+
+[[resort]]
+id = "timberline"
+name = "Timberline"
+short = "Timberline"
+region = "pnw"
+state = "OR"
+lat = 45.3311
+lon = -121.7113
+base_ft = 4000
+point_ft = 6000
+summit_ft = 8540
+drive = [73, 62]
+links = { report = "https://www.timberlinelodge.com/conditions", cams = "https://www.timberlinelodge.com/snowcameras", roads = "https://www.tripcheck.com/", avy = "https://nwac.us/avalanche-forecast/#/mt-hood", tickets = "https://timberlinelodge.com/mountain/lift-tickets/" }
+
+[[resort]]
+id = "hood-meadows"
+name = "Mt Hood Meadows"
+short = "Meadows"
+region = "pnw"
+state = "OR"
+lat = 45.3297
+lon = -121.665
+base_ft = 4523
+point_ft = 5417
+summit_ft = 7300
+drive = [80, 67]
+links = { report = "https://www.skihood.com/the-mountain/conditions", cams = "https://www.skihood.com/the-mountain/webcams", roads = "https://www.tripcheck.com/", avy = "https://nwac.us/avalanche-forecast/#/mt-hood", tickets = "https://www.skihood.com/store/tickets-and-passes" }
+
+[[resort]]
+id = "cooper-spur"
+name = "Cooper Spur"
+short = "Cooper Spur"
+region = "pnw"
+state = "OR"
+lat = 45.425
+lon = -121.596
+base_ft = 4000
+point_ft = 4175
+summit_ft = 4350
+drive = [89, 88]
+links = { report = "https://www.cooperspur.com/conditions-report", cams = "https://www.cooperspur.com/", roads = "https://www.tripcheck.com/", avy = "https://nwac.us/avalanche-forecast/#/mt-hood", tickets = "https://cooperspur.com/shop/" }
+
+[[resort]]
+id = "hoodoo"
+name = "Hoodoo"
+short = "Hoodoo"
+region = "pnw"
+state = "OR"
+lat = 44.409
+lon = -121.872
+base_ft = 4668
+point_ft = 5200
+summit_ft = 5703
+drive = [136, 135]
+links = { report = "https://www.skihoodoo.com/", cams = "https://www.skihoodoo.com/", roads = "https://www.tripcheck.com/", avy = "https://www.coavalanche.org/", tickets = "https://skihoodoo.com/rates" }
+
+[[resort]]
+id = "white-pass"
+name = "White Pass"
+short = "White Pass"
+region = "pnw"
+state = "WA"
+lat = 46.638
+lon = -121.391
+base_ft = 4500
+point_ft = 5500
+summit_ft = 6500
+drive = [156, 160]
+links = { report = "https://skiwhitepass.com/", cams = "https://skiwhitepass.com/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "https://nwac.us/", tickets = "https://skiwhitepass.com/the-mountain/lift-tickets" }
+
+[[resort]]
+id = "willamette-pass"
+name = "Willamette Pass"
+short = "Willamette"
+region = "pnw"
+state = "OR"
+lat = 43.6
+lon = -122.036
+base_ft = 5120
+point_ft = 5900
+summit_ft = 6683
+drive = [169, 175]
+links = { report = "https://www.willamettepass.ski/", cams = "https://www.willamettepass.ski/", roads = "https://www.tripcheck.com/", avy = "https://www.coavalanche.org/", tickets = "https://store.willamettepass.ski/" }
+
+[[resort]]
+id = "crystal"
+name = "Crystal Mountain"
+short = "Crystal"
+region = "pnw"
+state = "WA"
+lat = 46.935
+lon = -121.474
+base_ft = 4400
+point_ft = 5640
+summit_ft = 6872
+drive = [185, 179]
+links = { report = "https://www.crystalmountainresort.com/", cams = "https://www.crystalmountainresort.com/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "https://nwac.us/", tickets = "https://www.crystalmountainresort.com/plan-your-trip/tickets-and-passes/day-tickets/winter-lift-tickets" }
+
+[[resort]]
+id = "alpental"
+name = "Alpental"
+short = "Alpental"
+region = "pnw"
+state = "WA"
+lat = 47.4445
+lon = -121.4275
+base_ft = 3140
+point_ft = 4280
+summit_ft = 5420
+drive = [185, 206]
+links = { report = "https://summitatsnoqualmie.com/", cams = "https://summitatsnoqualmie.com/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "https://nwac.us/", tickets = "https://www.summitatsnoqualmie.com/tickets" }
+
+[[resort]]
+id = "snoqualmie"
+name = "Summit at Snoqualmie"
+short = "Snoqualmie"
+region = "pnw"
+state = "WA"
+lat = 47.424
+lon = -121.416
+base_ft = 3000
+point_ft = 3430
+summit_ft = 3865
+drive = [190, 205]
+links = { report = "https://summitatsnoqualmie.com/", cams = "https://summitatsnoqualmie.com/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "https://nwac.us/", tickets = "https://www.summitatsnoqualmie.com/tickets" }
+
+[[resort]]
+id = "bachelor"
+name = "Mt Bachelor"
+short = "Bachelor"
+region = "pnw"
+state = "OR"
+lat = 43.984
+lon = -121.69
+base_ft = 5700
+point_ft = 7000
+summit_ft = 9065
+drive = [207, 199]
+links = { report = "https://www.mtbachelor.com/conditions-report/", cams = "https://www.mtbachelor.com/webcams/", roads = "https://www.tripcheck.com/", avy = "https://www.coavalanche.org/", tickets = "https://www.mtbachelor.com/tickets-passes/lift-tickets/" }
+
+[[resort]]
+id = "stevens"
+name = "Stevens Pass"
+short = "Stevens"
+region = "pnw"
+state = "WA"
+lat = 47.7448
+lon = -121.089
+base_ft = 4061
+point_ft = 4950
+summit_ft = 5845
+drive = [233, 249]
+links = { report = "https://www.stevenspass.com/", cams = "https://www.stevenspass.com/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "https://nwac.us/", tickets = "https://www.stevenspass.com/plan-your-trip/lift-access/tickets.aspx" }
+
+[[resort]]
+id = "anthony-lakes"
+name = "Anthony Lakes"
+short = "Anthony Lakes"
+region = "pnw"
+state = "OR"
+lat = 44.964
+lon = -118.235
+base_ft = 7100
+point_ft = 7550
+summit_ft = 8000
+drive = [266, 305]
+links = { report = "https://anthonylakes.com/", cams = "https://anthonylakes.com/", roads = "https://www.tripcheck.com/", avy = "https://wallowaavalanchecenter.org/", tickets = "https://anthonylakes.com/winter/day-tickets/" }
+
+[[resort]]
+id = "bluewood"
+name = "Bluewood"
+short = "Bluewood"
+region = "pnw"
+state = "WA"
+lat = 46.082
+lon = -117.851
+base_ft = 4545
+point_ft = 5110
+summit_ft = 5670
+drive = [277, 289]
+links = { report = "https://bluewood.com/", cams = "https://bluewood.com/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "", tickets = "https://bluewood.com/tickets" }
+
+[[resort]]
+id = "mission-ridge"
+name = "Mission Ridge"
+short = "Mission"
+region = "pnw"
+state = "WA"
+lat = 47.292
+lon = -120.399
+base_ft = 4570
+point_ft = 5700
+summit_ft = 6820
+drive = [285, 310]
+links = { report = "https://www.missionridge.com/", cams = "https://www.missionridge.com/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "https://nwac.us/", tickets = "https://www.missionridge.com/tickets/" }
+
+[[resort]]
+id = "ashland"
+name = "Mt Ashland"
+short = "Ashland"
+region = "pnw"
+state = "OR"
+lat = 42.0837
+lon = -122.7147
+base_ft = 6350
+point_ft = 6940
+summit_ft = 7533
+drive = [296, 309]
+links = { report = "https://www.mtashland.com/", cams = "https://www.mtashland.com/", roads = "https://www.tripcheck.com/", avy = "", tickets = "https://www.mtashland.com/lift-tickets/" }
+
+[[resort]]
+id = "baker"
+name = "Mt Baker"
+short = "Baker"
+region = "pnw"
+state = "WA"
+lat = 48.862
+lon = -121.654
+base_ft = 3500
+point_ft = 4300
+summit_ft = 5089
+drive = [294, 304]
+links = { report = "https://www.mtbaker.us/", cams = "https://www.mtbaker.us/", roads = "https://wsdot.com/travel/real-time/mountainpasses", avy = "https://nwac.us/", tickets = "https://www.mtbaker.us/tickets-and-passes/daily-lift-tickets/" }
+
+# Added 2026-12-21 at the owner's request (Idaho and California, 5.7 to 7.1 h from Portland).
+# Elevations from each resort's Wikipedia infobox, except Mt Shasta (5,500 to 6,890 ft lift-served,
+# the resort's own figures). Mid is halfway between base and summit. tz overrides the region's.
+# drivable = false: past the owner's last-minute weekend drive (about 5 h), so left out of email
+# alerts and the daily email's top-5 Northwest list. It still shows on the site.
+
+[[resort]]
+id = "mt-shasta"
+drivable = false
+name = "Mt Shasta Ski Park"
+short = "Mt Shasta"
+region = "pnw"
+state = "CA"
+tz = "America/Los_Angeles"
+lat = 41.3208
+lon = -122.2039
+base_ft = 5500
+point_ft = 6200
+summit_ft = 6890
+drive = [339, 372]
+links = { report = "https://www.skipark.com/", cams = "https://www.skipark.com/", roads = "https://quickmap.dot.ca.gov/", avy = "https://www.shastaavalanche.org/", tickets = "https://www.skipark.com/winter/lift-tickets-1" }
+
+[[resort]]
+id = "silver"
+drivable = false
+name = "Silver Mountain"
+short = "Silver Mtn"
+region = "pnw"
+state = "ID"
+tz = "America/Los_Angeles"
+lat = 47.495
+lon = -116.135
+base_ft = 4100
+point_ft = 5200
+summit_ft = 6297
+drive = [383, 425]
+links = { report = "https://www.silvermt.com/", cams = "https://www.silvermt.com/", roads = "https://511.idaho.gov/", avy = "https://www.idahopanhandleavalanche.org/", tickets = "https://silvermt.com/lift-tickets/" }
+
+[[resort]]
+id = "lookout"
+drivable = false
+name = "Lookout Pass"
+short = "Lookout"
+region = "pnw"
+state = "ID"
+tz = "America/Los_Angeles"
+lat = 47.453
+lon = -115.707
+base_ft = 4500
+point_ft = 5320
+summit_ft = 6150
+drive = [380, 440]
+links = { report = "https://skilookout.com/", cams = "https://skilookout.com/", roads = "https://511.idaho.gov/", avy = "https://www.idahopanhandleavalanche.org/", tickets = "https://skilookout.com/lift-tickets/" }
+
+[[resort]]
+id = "schweitzer"
+drivable = false
+name = "Schweitzer"
+short = "Schweitzer"
+region = "pnw"
+state = "ID"
+tz = "America/Los_Angeles"
+lat = 48.367
+lon = -116.623
+base_ft = 3960
+point_ft = 5180
+summit_ft = 6400
+drive = [385, 434]
+links = { report = "https://www.schweitzer.com/", cams = "https://www.schweitzer.com/", roads = "https://511.idaho.gov/", avy = "https://www.idahopanhandleavalanche.org/", tickets = "https://www.schweitzer.com/plan-your-trip/tickets-and-passes" }
+
+[[resort]]
+id = "bogus"
+drivable = false
+name = "Bogus Basin"
+short = "Bogus"
+region = "pnw"
+state = "ID"
+tz = "America/Boise"
+lat = 43.764
+lon = -116.104
+base_ft = 5790
+point_ft = 6690
+summit_ft = 7582
+drive = [386, 448]
+links = { report = "https://bogusbasin.org/", cams = "https://bogusbasin.org/", roads = "https://511.idaho.gov/", avy = "https://www.payetteavalanche.org/", tickets = "https://bogusbasin.org/tickets-passes/winter-tickets/" }
+
+[[resort]]
+id = "brundage"
+drivable = false
+name = "Brundage Mountain"
+short = "Brundage"
+region = "pnw"
+state = "ID"
+tz = "America/Boise"
+lat = 45.005
+lon = -116.155
+base_ft = 5840
+point_ft = 6740
+summit_ft = 7640
+drive = [402, 457]
+links = { report = "https://brundage.com/", cams = "https://brundage.com/", roads = "https://511.idaho.gov/", avy = "https://www.payetteavalanche.org/", tickets = "https://brundage.com/daily-lift-tickets/" }
+
+[[resort]]
+id = "tamarack"
+drivable = false
+name = "Tamarack"
+short = "Tamarack"
+region = "pnw"
+state = "ID"
+tz = "America/Boise"
+lat = 44.671
+lon = -116.123
+base_ft = 4900
+point_ft = 6280
+summit_ft = 7660
+drive = [429, 479]
+links = { report = "https://tamarackidaho.com/", cams = "https://tamarackidaho.com/", roads = "https://511.idaho.gov/", avy = "https://www.payetteavalanche.org/", tickets = "https://tamarackidaho.com/tickets-passes" }
+
+[[resort]]
+id = "loveland"
+name = "Loveland"
+short = "Loveland"
+region = "colorado"
+state = "CO"
+lat = 39.68
+lon = -105.897
+base_ft = 10800
+point_ft = 11900
+summit_ft = 13010
+links = { report = "https://skiloveland.com/", cams = "https://skiloveland.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "https://skiloveland.com/lift-tickets/" }
+
+[[resort]]
+id = "abasin"
+name = "Arapahoe Basin"
+short = "A-Basin"
+region = "colorado"
+state = "CO"
+lat = 39.642
+lon = -105.872
+base_ft = 10780
+point_ft = 11920
+summit_ft = 13050
+links = { report = "https://www.arapahoebasin.com/", cams = "https://www.arapahoebasin.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "https://www.arapahoebasin.com/tickets-and-passes/" }
+
+[[resort]]
+id = "keystone"
+name = "Keystone"
+short = "Keystone"
+region = "colorado"
+state = "CO"
+lat = 39.605
+lon = -105.954
+base_ft = 9280
+point_ft = 10840
+summit_ft = 12408
+links = { report = "https://www.keystoneresort.com/", cams = "https://www.keystoneresort.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "https://www.keystoneresort.com/plan-your-trip/lift-access/tickets.aspx" }
+
+[[resort]]
+id = "breckenridge"
+name = "Breckenridge"
+short = "Breck"
+region = "colorado"
+state = "CO"
+lat = 39.48
+lon = -106.067
+base_ft = 9600
+point_ft = 11300
+summit_ft = 12998
+links = { report = "https://www.breckenridge.com/", cams = "https://www.breckenridge.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "https://www.breckenridge.com/plan-your-trip/lift-access/tickets.aspx" }
+
+[[resort]]
+id = "copper"
+name = "Copper Mountain"
+short = "Copper"
+region = "colorado"
+state = "CO"
+lat = 39.502
+lon = -106.156
+base_ft = 9712
+point_ft = 11010
+summit_ft = 12313
+links = { report = "https://www.coppercolorado.com/", cams = "https://www.coppercolorado.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/" }
+
+[[resort]]
+id = "vail"
+name = "Vail"
+short = "Vail"
+region = "colorado"
+state = "CO"
+lat = 39.639
+lon = -106.374
+base_ft = 8120
+point_ft = 9850
+summit_ft = 11570
+links = { report = "https://www.vail.com/", cams = "https://www.vail.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "https://www.vail.com/plan-your-trip/lift-access/tickets.aspx" }
+
+[[resort]]
+id = "beaver-creek"
+name = "Beaver Creek"
+short = "Beaver Creek"
+region = "colorado"
+state = "CO"
+lat = 39.631
+lon = -106.522
+base_ft = 8100
+point_ft = 9770
+summit_ft = 11440
+links = { report = "https://www.beavercreek.com/", cams = "https://www.beavercreek.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "" }
+
+[[resort]]
+id = "winter-park"
+name = "Winter Park"
+short = "Winter Park"
+region = "colorado"
+state = "CO"
+lat = 39.887
+lon = -105.762
+base_ft = 9000
+point_ft = 10530
+summit_ft = 12060
+links = { report = "https://www.winterparkresort.com/", cams = "https://www.winterparkresort.com/", roads = "https://www.cotrip.org/", avy = "https://avalanche.state.co.us/", tickets = "https://www.winterparkresort.com/plan-your-trip/lift-tickets-ski-pass" }

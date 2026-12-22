@@ -1,0 +1,110 @@
+# Builds data.json for every resort, checks it, saves the accuracy history, and deploys the site.
+# Runs every 3 hours (off the busy top of the hour) and whenever you press "Run workflow". Times are UTC.
+name: Forecast
+on:
+  schedule:
+    - cron: "35 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "src/forecast/**", "src/assemble.py", "config/**", "tests/**", ".github/workflows/forecast.yml"]
+
+permissions:
+  contents: write   # commit state/history.json
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Season check
+        id: season
+        run: |
+          end=$(python3 -c "import tomllib;print(tomllib.load(open('config/site.toml','rb'))['season_end'])")
+          today=$(TZ=America/Los_Angeles date +%F)
+          if [[ "${{ github.event_name }}" == "schedule" && "$today" > "$end" ]]; then
+            echo "Season ended $end: skipping the scheduled build."; echo "run=false" >> $GITHUB_OUTPUT
+          else
+            echo "run=true" >> $GITHUB_OUTPUT
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.season.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        if: steps.season.outputs.run == 'true'
+        run: |
+          pip install -q omfiles numpy pillow
+          # font for the email pictures; they fall back to DejaVu without it
+          timeout 90 sudo apt-get install -y -qq fonts-inter || true
+
+      - name: Build forecast
+        if: steps.season.outputs.run == 'true'
+        run: |
+          mkdir -p _work _site
+          cp state/history.json _work/history.json
+          cp state/snotel_stations.json _work/ 2>/dev/null || true
+          curl -sf -m 30 https://rockritchy.github.io/outcast/data.json -o _work/previous.json || true
+          cd /tmp && python3 -I "$GITHUB_WORKSPACE/src/forecast/build.py" "$GITHUB_WORKSPACE/_work"
+
+      - name: Check
+        if: steps.season.outputs.run == 'true'
+        run: python3 -I tests/check_data.py _work/data.json hood-meadows loveland
+
+      - name: Email text
+        if: steps.season.outputs.run == 'true'
+        run: |
+          curl -sf -m 30 https://rockritchy.github.io/outcast/emails/alerts.json -o _work/prev_alerts.json || true
+          python3 -I src/forecast/alerts.py _work/data.json _work _work/prev_alerts.json
+
+      - name: Save accuracy history
+        if: steps.season.outputs.run == 'true'
+        run: |
+          cp _work/history.json state/history.json
+          cp _work/snotel_stations.json state/ 2>/dev/null || true
+          git add state/
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -q -m "Update forecast history [skip ci]"
+            git pull -q --rebase origin main && git push -q origin HEAD:main
+          fi
+
+      - name: Assemble site
+        if: steps.season.outputs.run == 'true'
+        run: |
+          # page and icons from the repo, this run's data.json, the latest maps copied from the live site
+          python3 -I src/assemble.py _site --data _work/data.json --emails _work/emails
+
+      - uses: actions/configure-pages@v5
+        if: steps.season.outputs.run == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.season.outputs.run == 'true'
+        with:
+          path: _site
+          retention-days: 1
+      # GitHub sometimes can't find the artifact it just stored ("No artifacts named github-pages").
+      # Wait and try once more before failing the run.
+      - id: deploy1
+        if: steps.season.outputs.run == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying the deploy
+        if: steps.season.outputs.run == 'true' && steps.deploy1.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: steps.season.outputs.run == 'true' && steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v4

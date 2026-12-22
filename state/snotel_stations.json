@@ -1,0 +1,2826 @@
+{
+"CO": [
+{
+"stationTriplet": "1005:CO:SNTL",
+"name": "Ute Creek",
+"latitude": 37.6148,
+"longitude": -105.37322,
+"elevation": 10720.0
+},
+{
+"stationTriplet": "1014:CO:SNTL",
+"name": "Middle Fork Camp",
+"latitude": 39.79565,
+"longitude": -106.02802,
+"elevation": 8960.0
+},
+{
+"stationTriplet": "1030:CO:SNTL",
+"name": "Arapaho Ridge",
+"latitude": 40.35098,
+"longitude": -106.38141,
+"elevation": 10960.0
+},
+{
+"stationTriplet": "1031:CO:SNTL",
+"name": "Never Summer",
+"latitude": 40.40392,
+"longitude": -105.95567,
+"elevation": 10300.0
+},
+{
+"stationTriplet": "1032:CO:SNTL",
+"name": "Rawah",
+"latitude": 40.70794,
+"longitude": -106.00727,
+"elevation": 9100.0
+},
+{
+"stationTriplet": "1033:CO:SNTL",
+"name": "Zirkel",
+"latitude": 40.79492,
+"longitude": -106.59544,
+"elevation": 9320.0
+},
+{
+"stationTriplet": "1040:CO:SNTL",
+"name": "Mccoy Park",
+"latitude": 39.60231,
+"longitude": -106.544,
+"elevation": 9500.0
+},
+{
+"stationTriplet": "1041:CO:SNTL",
+"name": "Beaver Ck Village",
+"latitude": 39.59871,
+"longitude": -106.51113,
+"elevation": 8530.0
+},
+{
+"stationTriplet": "1042:CO:SNTL",
+"name": "Wild Basin",
+"latitude": 40.201,
+"longitude": -105.6025,
+"elevation": 9410.0
+},
+{
+"stationTriplet": "1057:CO:SNTL",
+"name": "Glen Cove",
+"latitude": 38.87602,
+"longitude": -105.07605,
+"elevation": 11410.0
+},
+{
+"stationTriplet": "1058:CO:SNTL",
+"name": "Grayback",
+"latitude": 37.47051,
+"longitude": -106.5379,
+"elevation": 11620.0
+},
+{
+"stationTriplet": "1059:CO:SNTL",
+"name": "Cochetopa Pass",
+"latitude": 38.16273,
+"longitude": -106.5988,
+"elevation": 10020.0
+},
+{
+"stationTriplet": "1060:CO:SNTL",
+"name": "Sharkstooth",
+"latitude": 37.50356,
+"longitude": -108.11405,
+"elevation": 10730.0
+},
+{
+"stationTriplet": "1061:CO:SNTL",
+"name": "Bear River",
+"latitude": 40.06152,
+"longitude": -107.00948,
+"elevation": 9100.0
+},
+{
+"stationTriplet": "1100:CO:SNTL",
+"name": "Saint Elmo",
+"latitude": 38.69985,
+"longitude": -106.36805,
+"elevation": 10420.0
+},
+{
+"stationTriplet": "1101:CO:SNTL",
+"name": "Chapman Tunnel",
+"latitude": 39.2621,
+"longitude": -106.62944,
+"elevation": 10090.0
+},
+{
+"stationTriplet": "1102:CO:SNTL",
+"name": "Hayden Pass",
+"latitude": 38.29303,
+"longitude": -105.85027,
+"elevation": 10700.0
+},
+{
+"stationTriplet": "1120:CO:SNTL",
+"name": "Elliot Ridge",
+"latitude": 39.8638,
+"longitude": -106.42473,
+"elevation": 10550.0
+},
+{
+"stationTriplet": "1122:CO:SNTL",
+"name": "Hourglass Lake",
+"latitude": 40.57717,
+"longitude": -105.62584,
+"elevation": 9380.0
+},
+{
+"stationTriplet": "1123:CO:SNTL",
+"name": "Long Draw Resv",
+"latitude": 40.51154,
+"longitude": -105.7654,
+"elevation": 9980.0
+},
+{
+"stationTriplet": "1124:CO:SNTL",
+"name": "Moon Pass",
+"latitude": 37.96627,
+"longitude": -106.55857,
+"elevation": 11110.0
+},
+{
+"stationTriplet": "1128:CO:SNTL",
+"name": "Sargents Mesa",
+"latitude": 38.2856,
+"longitude": -106.37085,
+"elevation": 11490.0
+},
+{
+"stationTriplet": "1141:CO:SNTL",
+"name": "Upper Taylor",
+"latitude": 38.99071,
+"longitude": -106.74504,
+"elevation": 10710.0
+},
+{
+"stationTriplet": "1160:CO:SNTL",
+"name": "Weminuche Creek",
+"latitude": 37.51968,
+"longitude": -107.32139,
+"elevation": 10730.0
+},
+{
+"stationTriplet": "1161:CO:SNTL",
+"name": "Black Mountain",
+"latitude": 40.8879,
+"longitude": -105.66404,
+"elevation": 8940.0
+},
+{
+"stationTriplet": "1185:CO:SNTL",
+"name": "Black Mesa",
+"latitude": 37.78968,
+"longitude": -108.18376,
+"elevation": 11580.0
+},
+{
+"stationTriplet": "1186:CO:SNTL",
+"name": "Fool Creek",
+"latitude": 39.86866,
+"longitude": -105.86765,
+"elevation": 11130.0
+},
+{
+"stationTriplet": "1187:CO:SNTL",
+"name": "High Lonesome",
+"latitude": 40.0359,
+"longitude": -105.75472,
+"elevation": 10630.0
+},
+{
+"stationTriplet": "1188:CO:SNTL",
+"name": "Wager Gulch",
+"latitude": 37.88248,
+"longitude": -107.36428,
+"elevation": 11110.0
+},
+{
+"stationTriplet": "1251:CO:SNTL",
+"name": "Sawtooth",
+"latitude": 40.13632,
+"longitude": -105.58486,
+"elevation": 9640.0
+},
+{
+"stationTriplet": "1252:CO:SNTL",
+"name": "Elkhead Divide",
+"latitude": 40.79637,
+"longitude": -107.10113,
+"elevation": 8780.0
+},
+{
+"stationTriplet": "1324:CO:SNTL",
+"name": "Rat Creek",
+"latitude": 37.93571,
+"longitude": -106.98192,
+"elevation": 11680.0
+},
+{
+"stationTriplet": "1325:CO:SNTL",
+"name": "Elwood Pass",
+"latitude": 37.40563,
+"longitude": -106.64136,
+"elevation": 11680.0
+},
+{
+"stationTriplet": "1326:CO:SNTL",
+"name": "Castle Peak",
+"latitude": 39.00074,
+"longitude": -106.83912,
+"elevation": 11510.0
+},
+{
+"stationTriplet": "1344:CO:SNTL",
+"name": "Alta Lakes",
+"latitude": 37.88929,
+"longitude": -107.84484,
+"elevation": 11290.0
+},
+{
+"stationTriplet": "303:CO:SNTL",
+"name": "Apishapa",
+"latitude": 37.33067,
+"longitude": -105.06766,
+"elevation": 10000.0
+},
+{
+"stationTriplet": "322:CO:SNTL",
+"name": "Bear Lake",
+"latitude": 40.31176,
+"longitude": -105.6467,
+"elevation": 9490.0
+},
+{
+"stationTriplet": "327:CO:SNTL",
+"name": "Beartown",
+"latitude": 37.71433,
+"longitude": -107.5124,
+"elevation": 11580.0
+},
+{
+"stationTriplet": "335:CO:SNTL",
+"name": "Berthoud Summit",
+"latitude": 39.80364,
+"longitude": -105.77786,
+"elevation": 11300.0
+},
+{
+"stationTriplet": "345:CO:SNTL",
+"name": "Bison Lake",
+"latitude": 39.76458,
+"longitude": -107.35628,
+"elevation": 10950.0
+},
+{
+"stationTriplet": "369:CO:SNTL",
+"name": "Brumley",
+"latitude": 39.08758,
+"longitude": -106.54231,
+"elevation": 10570.0
+},
+{
+"stationTriplet": "378:CO:SNTL",
+"name": "Burro Mountain",
+"latitude": 39.87504,
+"longitude": -107.59902,
+"elevation": 9290.0
+},
+{
+"stationTriplet": "380:CO:SNTL",
+"name": "Butte",
+"latitude": 38.89435,
+"longitude": -106.95327,
+"elevation": 10190.0
+},
+{
+"stationTriplet": "387:CO:SNTL",
+"name": "Cascade #2",
+"latitude": 37.65751,
+"longitude": -107.80287,
+"elevation": 8990.0
+},
+{
+"stationTriplet": "408:CO:SNTL",
+"name": "Columbine",
+"latitude": 40.39591,
+"longitude": -106.60437,
+"elevation": 9170.0
+},
+{
+"stationTriplet": "409:CO:SNTL",
+"name": "Columbine Pass",
+"latitude": 38.41819,
+"longitude": -108.38313,
+"elevation": 9160.0
+},
+{
+"stationTriplet": "412:CO:SNTL",
+"name": "Copeland Lake",
+"latitude": 40.20733,
+"longitude": -105.5695,
+"elevation": 8570.0
+},
+{
+"stationTriplet": "415:CO:SNTL",
+"name": "Copper Mountain",
+"latitude": 39.48917,
+"longitude": -106.17154,
+"elevation": 10500.0
+},
+{
+"stationTriplet": "426:CO:SNTL",
+"name": "Crosho",
+"latitude": 40.16749,
+"longitude": -107.05769,
+"elevation": 8960.0
+},
+{
+"stationTriplet": "430:CO:SNTL",
+"name": "Culebra #2",
+"latitude": 37.20939,
+"longitude": -105.19988,
+"elevation": 10560.0
+},
+{
+"stationTriplet": "431:CO:SNTL",
+"name": "Cumbres Trestle",
+"latitude": 37.01877,
+"longitude": -106.45275,
+"elevation": 10030.0
+},
+{
+"stationTriplet": "438:CO:SNTL",
+"name": "Deadman Hill",
+"latitude": 40.80572,
+"longitude": -105.77018,
+"elevation": 10240.0
+},
+{
+"stationTriplet": "457:CO:SNTL",
+"name": "Dry Lake",
+"latitude": 40.5337,
+"longitude": -106.7814,
+"elevation": 8240.0
+},
+{
+"stationTriplet": "465:CO:SNTL",
+"name": "El Diente Peak",
+"latitude": 37.78607,
+"longitude": -108.02235,
+"elevation": 10210.0
+},
+{
+"stationTriplet": "467:CO:SNTL",
+"name": "Elk River",
+"latitude": 40.84758,
+"longitude": -106.96861,
+"elevation": 8710.0
+},
+{
+"stationTriplet": "485:CO:SNTL",
+"name": "Fremont Pass",
+"latitude": 39.38014,
+"longitude": -106.19784,
+"elevation": 11310.0
+},
+{
+"stationTriplet": "505:CO:SNTL",
+"name": "Grizzly Peak",
+"latitude": 39.64646,
+"longitude": -105.8694,
+"elevation": 11110.0
+},
+{
+"stationTriplet": "531:CO:SNTL",
+"name": "Hoosier Pass",
+"latitude": 39.36092,
+"longitude": -106.05999,
+"elevation": 11600.0
+},
+{
+"stationTriplet": "538:CO:SNTL",
+"name": "Idarado",
+"latitude": 37.93389,
+"longitude": -107.6762,
+"elevation": 9780.0
+},
+{
+"stationTriplet": "542:CO:SNTL",
+"name": "Independence Pass",
+"latitude": 39.07543,
+"longitude": -106.61154,
+"elevation": 10570.0
+},
+{
+"stationTriplet": "547:CO:SNTL",
+"name": "Ivanhoe",
+"latitude": 39.29228,
+"longitude": -106.54907,
+"elevation": 10540.0
+},
+{
+"stationTriplet": "551:CO:SNTL",
+"name": "Joe Wright",
+"latitude": 40.53285,
+"longitude": -105.88747,
+"elevation": 10140.0
+},
+{
+"stationTriplet": "556:CO:SNTL",
+"name": "Kiln",
+"latitude": 39.3172,
+"longitude": -106.61501,
+"elevation": 9610.0
+},
+{
+"stationTriplet": "564:CO:SNTL",
+"name": "Lake Eldora",
+"latitude": 39.93659,
+"longitude": -105.59031,
+"elevation": 9700.0
+},
+{
+"stationTriplet": "565:CO:SNTL",
+"name": "Lake Irene",
+"latitude": 40.41446,
+"longitude": -105.81941,
+"elevation": 10680.0
+},
+{
+"stationTriplet": "580:CO:SNTL",
+"name": "Lily Pond",
+"latitude": 37.38028,
+"longitude": -106.54823,
+"elevation": 11070.0
+},
+{
+"stationTriplet": "586:CO:SNTL",
+"name": "Lizard Head Pass",
+"latitude": 37.79895,
+"longitude": -107.92475,
+"elevation": 10190.0
+},
+{
+"stationTriplet": "589:CO:SNTL",
+"name": "Lone Cone",
+"latitude": 37.89169,
+"longitude": -108.19636,
+"elevation": 9730.0
+},
+{
+"stationTriplet": "602:CO:SNTL",
+"name": "Loveland Basin",
+"latitude": 39.67428,
+"longitude": -105.90264,
+"elevation": 11410.0
+},
+{
+"stationTriplet": "607:CO:SNTL",
+"name": "Lynx Pass",
+"latitude": 40.07832,
+"longitude": -106.67095,
+"elevation": 8910.0
+},
+{
+"stationTriplet": "618:CO:SNTL",
+"name": "Mc Clure Pass",
+"latitude": 39.12899,
+"longitude": -107.28834,
+"elevation": 8760.0
+},
+{
+"stationTriplet": "622:CO:SNTL",
+"name": "Mesa Lakes",
+"latitude": 39.05738,
+"longitude": -108.05756,
+"elevation": 10160.0
+},
+{
+"stationTriplet": "624:CO:SNTL",
+"name": "Middle Creek",
+"latitude": 37.61779,
+"longitude": -107.03932,
+"elevation": 11260.0
+},
+{
+"stationTriplet": "629:CO:SNTL",
+"name": "Mineral Creek",
+"latitude": 37.84737,
+"longitude": -107.72657,
+"elevation": 10030.0
+},
+{
+"stationTriplet": "632:CO:SNTL",
+"name": "Molas Lake",
+"latitude": 37.74929,
+"longitude": -107.68933,
+"elevation": 10610.0
+},
+{
+"stationTriplet": "658:CO:SNTL",
+"name": "Nast Lake",
+"latitude": 39.29695,
+"longitude": -106.60786,
+"elevation": 8710.0
+},
+{
+"stationTriplet": "663:CO:SNTL",
+"name": "Niwot",
+"latitude": 40.03581,
+"longitude": -105.5452,
+"elevation": 9940.0
+},
+{
+"stationTriplet": "669:CO:SNTL",
+"name": "North Lost Trail",
+"latitude": 39.07818,
+"longitude": -107.14388,
+"elevation": 9190.0
+},
+{
+"stationTriplet": "675:CO:SNTL",
+"name": "Overland Res.",
+"latitude": 39.09035,
+"longitude": -107.63583,
+"elevation": 9890.0
+},
+{
+"stationTriplet": "680:CO:SNTL",
+"name": "Park Cone",
+"latitude": 38.81982,
+"longitude": -106.58962,
+"elevation": 9600.0
+},
+{
+"stationTriplet": "682:CO:SNTL",
+"name": "Park Reservoir",
+"latitude": 39.04433,
+"longitude": -107.87951,
+"elevation": 9990.0
+},
+{
+"stationTriplet": "688:CO:SNTL",
+"name": "Phantom Valley",
+"latitude": 40.39803,
+"longitude": -105.84606,
+"elevation": 9030.0
+},
+{
+"stationTriplet": "701:CO:SNTL",
+"name": "Porphyry Creek",
+"latitude": 38.48864,
+"longitude": -106.33967,
+"elevation": 10790.0
+},
+{
+"stationTriplet": "709:CO:SNTL",
+"name": "Rabbit Ears",
+"latitude": 40.36735,
+"longitude": -106.74118,
+"elevation": 9390.0
+},
+{
+"stationTriplet": "713:CO:SNTL",
+"name": "Red Mountain Pass",
+"latitude": 37.89168,
+"longitude": -107.71389,
+"elevation": 11060.0
+},
+{
+"stationTriplet": "717:CO:SNTL",
+"name": "Ripple Creek",
+"latitude": 40.10844,
+"longitude": -107.29383,
+"elevation": 10340.0
+},
+{
+"stationTriplet": "718:CO:SNTL",
+"name": "Roach",
+"latitude": 40.87498,
+"longitude": -106.04675,
+"elevation": 9710.0
+},
+{
+"stationTriplet": "737:CO:SNTL",
+"name": "Schofield Pass",
+"latitude": 39.01467,
+"longitude": -107.04933,
+"elevation": 10640.0
+},
+{
+"stationTriplet": "739:CO:SNTL",
+"name": "Scotch Creek",
+"latitude": 37.64562,
+"longitude": -108.00833,
+"elevation": 9160.0
+},
+{
+"stationTriplet": "762:CO:SNTL",
+"name": "Slumgullion",
+"latitude": 37.99076,
+"longitude": -107.20392,
+"elevation": 11560.0
+},
+{
+"stationTriplet": "773:CO:SNTL",
+"name": "South Colony",
+"latitude": 37.96647,
+"longitude": -105.53671,
+"elevation": 10790.0
+},
+{
+"stationTriplet": "780:CO:SNTL",
+"name": "Spud Mountain",
+"latitude": 37.69883,
+"longitude": -107.77841,
+"elevation": 10660.0
+},
+{
+"stationTriplet": "793:CO:SNTL",
+"name": "Stillwater Creek",
+"latitude": 40.22532,
+"longitude": -105.9198,
+"elevation": 8760.0
+},
+{
+"stationTriplet": "797:CO:SNTL",
+"name": "Stump Lakes",
+"latitude": 37.47647,
+"longitude": -107.63348,
+"elevation": 11230.0
+},
+{
+"stationTriplet": "802:CO:SNTL",
+"name": "Summit Ranch",
+"latitude": 39.71803,
+"longitude": -106.1577,
+"elevation": 9350.0
+},
+{
+"stationTriplet": "825:CO:SNTL",
+"name": "Tower",
+"latitude": 40.5374,
+"longitude": -106.67655,
+"elevation": 10610.0
+},
+{
+"stationTriplet": "827:CO:SNTL",
+"name": "Trapper Lake",
+"latitude": 39.99881,
+"longitude": -107.23618,
+"elevation": 9750.0
+},
+{
+"stationTriplet": "829:CO:SNTL",
+"name": "Trinchera",
+"latitude": 37.35296,
+"longitude": -105.23259,
+"elevation": 10860.0
+},
+{
+"stationTriplet": "838:CO:SNTL",
+"name": "University Camp",
+"latitude": 40.03307,
+"longitude": -105.57562,
+"elevation": 10330.0
+},
+{
+"stationTriplet": "839:CO:SNTL",
+"name": "Upper Rio Grande",
+"latitude": 37.72172,
+"longitude": -107.25971,
+"elevation": 9370.0
+},
+{
+"stationTriplet": "840:CO:SNTL",
+"name": "Upper San Juan",
+"latitude": 37.48563,
+"longitude": -106.83528,
+"elevation": 10140.0
+},
+{
+"stationTriplet": "842:CO:SNTL",
+"name": "Vail Mountain",
+"latitude": 39.61765,
+"longitude": -106.38019,
+"elevation": 10290.0
+},
+{
+"stationTriplet": "843:CO:SNTL",
+"name": "Vallecito",
+"latitude": 37.48524,
+"longitude": -107.50748,
+"elevation": 10740.0
+},
+{
+"stationTriplet": "857:CO:SNTL",
+"name": "Whiskey Ck",
+"latitude": 37.21423,
+"longitude": -105.12262,
+"elevation": 10260.0
+},
+{
+"stationTriplet": "869:CO:SNTL",
+"name": "Willow Creek Pass",
+"latitude": 40.34734,
+"longitude": -106.0952,
+"elevation": 9520.0
+},
+{
+"stationTriplet": "870:CO:SNTL",
+"name": "Willow Park",
+"latitude": 40.43397,
+"longitude": -105.73588,
+"elevation": 10710.0
+},
+{
+"stationTriplet": "874:CO:SNTL",
+"name": "Wolf Creek Summit",
+"latitude": 37.47903,
+"longitude": -106.80234,
+"elevation": 10930.0
+},
+{
+"stationTriplet": "904:CO:SNTL",
+"name": "Columbus Basin",
+"latitude": 37.44146,
+"longitude": -108.02468,
+"elevation": 10780.0
+},
+{
+"stationTriplet": "905:CO:SNTL",
+"name": "Mancos",
+"latitude": 37.43109,
+"longitude": -108.17005,
+"elevation": 10020.0
+},
+{
+"stationTriplet": "913:CO:SNTL",
+"name": "Buffalo Park",
+"latitude": 40.22838,
+"longitude": -106.5962,
+"elevation": 9240.0
+},
+{
+"stationTriplet": "914:CO:SNTL",
+"name": "Medano Pass",
+"latitude": 37.85192,
+"longitude": -105.43666,
+"elevation": 9650.0
+},
+{
+"stationTriplet": "935:CO:SNTL",
+"name": "Jackwhacker Gulch",
+"latitude": 39.57096,
+"longitude": -105.80355,
+"elevation": 11030.0
+},
+{
+"stationTriplet": "936:CO:SNTL",
+"name": "Echo Lake",
+"latitude": 39.65539,
+"longitude": -105.59358,
+"elevation": 10660.0
+},
+{
+"stationTriplet": "937:CO:SNTL",
+"name": "Michigan Creek",
+"latitude": 39.43579,
+"longitude": -105.91072,
+"elevation": 10700.0
+},
+{
+"stationTriplet": "938:CO:SNTL",
+"name": "Buckskin Joe",
+"latitude": 39.30378,
+"longitude": -106.11316,
+"elevation": 11160.0
+},
+{
+"stationTriplet": "939:CO:SNTL",
+"name": "Rough And Tumble",
+"latitude": 39.02611,
+"longitude": -106.08063,
+"elevation": 10420.0
+},
+{
+"stationTriplet": "940:CO:SNTL",
+"name": "Lost Dog",
+"latitude": 40.81557,
+"longitude": -106.74833,
+"elevation": 9350.0
+},
+{
+"stationTriplet": "970:CO:SNTL",
+"name": "Jones Pass",
+"latitude": 39.7645,
+"longitude": -105.90655,
+"elevation": 10430.0
+}
+],
+"OR": [
+{
+"stationTriplet": "1000:OR:SNTL",
+"name": "Annie Springs",
+"latitude": 42.87007,
+"longitude": -122.16518,
+"elevation": 6020.0
+},
+{
+"stationTriplet": "1010:OR:SNTL",
+"name": "Crazyman Flat",
+"latitude": 42.6381,
+"longitude": -120.94917,
+"elevation": 6190.0
+},
+{
+"stationTriplet": "1044:OR:SNTL",
+"name": "Toketee Airstrip",
+"latitude": 43.22718,
+"longitude": -122.42537,
+"elevation": 3240.0
+},
+{
+"stationTriplet": "1077:OR:SNTL",
+"name": "Swan Lake Mtn",
+"latitude": 42.41323,
+"longitude": -121.68002,
+"elevation": 6830.0
+},
+{
+"stationTriplet": "1078:OR:SNTL",
+"name": "Sun Pass",
+"latitude": 42.78637,
+"longitude": -121.97715,
+"elevation": 5400.0
+},
+{
+"stationTriplet": "1079:OR:SNTL",
+"name": "Milk Shakes",
+"latitude": 45.9821,
+"longitude": -117.94883,
+"elevation": 5580.0
+},
+{
+"stationTriplet": "1084:OR:SNTL",
+"name": "Miller Woods",
+"latitude": 45.24755,
+"longitude": -123.27563,
+"elevation": 420.0
+},
+{
+"stationTriplet": "1158:OR:SNTL",
+"name": "Howard Prairie",
+"latitude": 42.215,
+"longitude": -122.3713,
+"elevation": 4580.0
+},
+{
+"stationTriplet": "1166:OR:SNTL",
+"name": "Bear Grass",
+"latitude": 44.3253,
+"longitude": -122.0938,
+"elevation": 4720.0
+},
+{
+"stationTriplet": "1167:OR:SNTL",
+"name": "Smith Ridge",
+"latitude": 44.30325,
+"longitude": -122.04053,
+"elevation": 3270.0
+},
+{
+"stationTriplet": "1314:OR:SNTL",
+"name": "Fifteenmile",
+"latitude": 45.35265,
+"longitude": -121.53,
+"elevation": 5970.0
+},
+{
+"stationTriplet": "302:OR:SNTL",
+"name": "Aneroid Lake #2",
+"latitude": 45.21332,
+"longitude": -117.19255,
+"elevation": 7430.0
+},
+{
+"stationTriplet": "304:OR:SNTL",
+"name": "Arbuckle Mtn",
+"latitude": 45.19085,
+"longitude": -119.25392,
+"elevation": 5770.0
+},
+{
+"stationTriplet": "331:OR:SNTL",
+"name": "Beaver Reservoir",
+"latitude": 45.14532,
+"longitude": -118.219,
+"elevation": 5140.0
+},
+{
+"stationTriplet": "341:OR:SNTL",
+"name": "Big Red Mountain",
+"latitude": 42.05257,
+"longitude": -122.85487,
+"elevation": 6060.0
+},
+{
+"stationTriplet": "343:OR:SNTL",
+"name": "Bigelow Camp",
+"latitude": 42.07875,
+"longitude": -123.34393,
+"elevation": 5130.0
+},
+{
+"stationTriplet": "344:OR:SNTL",
+"name": "Billie Creek Divide",
+"latitude": 42.40717,
+"longitude": -122.26617,
+"elevation": 5280.0
+},
+{
+"stationTriplet": "351:OR:SNTL",
+"name": "Blazed Alder",
+"latitude": 45.4287,
+"longitude": -121.85605,
+"elevation": 3660.0
+},
+{
+"stationTriplet": "357:OR:SNTL",
+"name": "Blue Mountain Spring",
+"latitude": 44.24767,
+"longitude": -118.51722,
+"elevation": 5880.0
+},
+{
+"stationTriplet": "361:OR:SNTL",
+"name": "Bourne",
+"latitude": 44.83052,
+"longitude": -118.18787,
+"elevation": 5850.0
+},
+{
+"stationTriplet": "362:OR:SNTL",
+"name": "Bowman Springs",
+"latitude": 45.36428,
+"longitude": -118.46715,
+"elevation": 4550.0
+},
+{
+"stationTriplet": "388:OR:SNTL",
+"name": "Cascade Summit",
+"latitude": 43.59042,
+"longitude": -122.0601,
+"elevation": 5100.0
+},
+{
+"stationTriplet": "395:OR:SNTL",
+"name": "Chemult Alternate",
+"latitude": 43.22625,
+"longitude": -121.80662,
+"elevation": 4850.0
+},
+{
+"stationTriplet": "398:OR:SNTL",
+"name": "Clackamas Lake",
+"latitude": 45.09658,
+"longitude": -121.75443,
+"elevation": 3400.0
+},
+{
+"stationTriplet": "401:OR:SNTL",
+"name": "Clear Lake",
+"latitude": 45.18832,
+"longitude": -121.6916,
+"elevation": 3810.0
+},
+{
+"stationTriplet": "406:OR:SNTL",
+"name": "Cold Springs Camp",
+"latitude": 42.53305,
+"longitude": -122.17683,
+"elevation": 5940.0
+},
+{
+"stationTriplet": "422:OR:SNTL",
+"name": "County Line",
+"latitude": 45.19107,
+"longitude": -118.55015,
+"elevation": 4840.0
+},
+{
+"stationTriplet": "434:OR:SNTL",
+"name": "Daly Lake",
+"latitude": 44.52147,
+"longitude": -122.08718,
+"elevation": 3690.0
+},
+{
+"stationTriplet": "440:OR:SNTL",
+"name": "Derr.",
+"latitude": 44.4465,
+"longitude": -119.93012,
+"elevation": 5850.0
+},
+{
+"stationTriplet": "442:OR:SNTL",
+"name": "Diamond Lake",
+"latitude": 43.18787,
+"longitude": -122.14003,
+"elevation": 5280.0
+},
+{
+"stationTriplet": "464:OR:SNTL",
+"name": "Eilertson Meadows",
+"latitude": 44.86887,
+"longitude": -118.11387,
+"elevation": 5510.0
+},
+{
+"stationTriplet": "470:OR:SNTL",
+"name": "Emigrant Springs",
+"latitude": 45.55808,
+"longitude": -118.45385,
+"elevation": 3790.0
+},
+{
+"stationTriplet": "477:OR:SNTL",
+"name": "Fish Creek",
+"latitude": 42.70993,
+"longitude": -118.63219,
+"elevation": 7700.0
+},
+{
+"stationTriplet": "479:OR:SNTL",
+"name": "Fish Lk.",
+"latitude": 42.3801,
+"longitude": -122.34943,
+"elevation": 4660.0
+},
+{
+"stationTriplet": "483:OR:SNTL",
+"name": "Fourmile Lake",
+"latitude": 42.43933,
+"longitude": -122.2288,
+"elevation": 5970.0
+},
+{
+"stationTriplet": "494:OR:SNTL",
+"name": "Gold Center",
+"latitude": 44.7638,
+"longitude": -118.3117,
+"elevation": 5400.0
+},
+{
+"stationTriplet": "504:OR:SNTL",
+"name": "Greenpoint",
+"latitude": 45.62237,
+"longitude": -121.70415,
+"elevation": 3320.0
+},
+{
+"stationTriplet": "523:OR:SNTL",
+"name": "High Ridge",
+"latitude": 45.69682,
+"longitude": -118.10657,
+"elevation": 4900.0
+},
+{
+"stationTriplet": "526:OR:SNTL",
+"name": "Hogg Pass",
+"latitude": 44.42042,
+"longitude": -121.85655,
+"elevation": 4800.0
+},
+{
+"stationTriplet": "529:OR:SNTL",
+"name": "Holland Meadows",
+"latitude": 43.66917,
+"longitude": -122.56877,
+"elevation": 4930.0
+},
+{
+"stationTriplet": "545:OR:SNTL",
+"name": "Irish Taylor",
+"latitude": 43.80368,
+"longitude": -121.94793,
+"elevation": 5540.0
+},
+{
+"stationTriplet": "552:OR:SNTL",
+"name": "Jump Off Joe",
+"latitude": 44.38605,
+"longitude": -122.16683,
+"elevation": 3530.0
+},
+{
+"stationTriplet": "558:OR:SNTL",
+"name": "King Mountain",
+"latitude": 42.72395,
+"longitude": -123.20037,
+"elevation": 4340.0
+},
+{
+"stationTriplet": "563:OR:SNTL",
+"name": "Lake Creek R.S.",
+"latitude": 44.21007,
+"longitude": -118.63752,
+"elevation": 5250.0
+},
+{
+"stationTriplet": "584:OR:SNTL",
+"name": "Little Meadows",
+"latitude": 44.61297,
+"longitude": -122.22565,
+"elevation": 4020.0
+},
+{
+"stationTriplet": "605:OR:SNTL",
+"name": "Lucky Strike",
+"latitude": 45.27478,
+"longitude": -118.8479,
+"elevation": 4970.0
+},
+{
+"stationTriplet": "608:OR:SNTL",
+"name": "Madison Butte",
+"latitude": 45.10513,
+"longitude": -119.49585,
+"elevation": 5150.0
+},
+{
+"stationTriplet": "614:OR:SNTL",
+"name": "Marion Forks",
+"latitude": 44.59397,
+"longitude": -121.97365,
+"elevation": 2590.0
+},
+{
+"stationTriplet": "619:OR:SNTL",
+"name": "Mckenzie",
+"latitude": 44.2103,
+"longitude": -121.87292,
+"elevation": 4770.0
+},
+{
+"stationTriplet": "647:OR:SNTL",
+"name": "Moss Springs",
+"latitude": 45.27173,
+"longitude": -117.68747,
+"elevation": 5760.0
+},
+{
+"stationTriplet": "651:OR:SNTL",
+"name": "Mt Hood Test Site",
+"latitude": 45.32097,
+"longitude": -121.7158,
+"elevation": 5380.0
+},
+{
+"stationTriplet": "653:OR:SNTL",
+"name": "Mt. Howard",
+"latitude": 45.26514,
+"longitude": -117.17377,
+"elevation": 7840.0
+},
+{
+"stationTriplet": "655:OR:SNTL",
+"name": "Mud Ridge",
+"latitude": 45.25362,
+"longitude": -121.73673,
+"elevation": 4070.0
+},
+{
+"stationTriplet": "660:OR:SNTL",
+"name": "New Crescent Lake",
+"latitude": 43.51185,
+"longitude": -121.97982,
+"elevation": 4910.0
+},
+{
+"stationTriplet": "666:OR:SNTL",
+"name": "North Fork",
+"latitude": 45.5505,
+"longitude": -122.00283,
+"elevation": 3070.0
+},
+{
+"stationTriplet": "671:OR:SNTL",
+"name": "Ochoco Meadows",
+"latitude": 44.42917,
+"longitude": -120.3311,
+"elevation": 5430.0
+},
+{
+"stationTriplet": "687:OR:SNTL",
+"name": "Peavine Ridge",
+"latitude": 45.04148,
+"longitude": -121.93252,
+"elevation": 3420.0
+},
+{
+"stationTriplet": "706:OR:SNTL",
+"name": "Quartz Mountain",
+"latitude": 42.31923,
+"longitude": -120.82533,
+"elevation": 5710.0
+},
+{
+"stationTriplet": "710:OR:SNTL",
+"name": "Railroad Overpass",
+"latitude": 43.65887,
+"longitude": -122.21272,
+"elevation": 2680.0
+},
+{
+"stationTriplet": "712:OR:SNTL",
+"name": "Red Hill",
+"latitude": 45.4643,
+"longitude": -121.70428,
+"elevation": 4410.0
+},
+{
+"stationTriplet": "719:OR:SNTL",
+"name": "Roaring River",
+"latitude": 43.90098,
+"longitude": -122.03063,
+"elevation": 4960.0
+},
+{
+"stationTriplet": "721:OR:SNTL",
+"name": "Rock Springs",
+"latitude": 44.00883,
+"longitude": -118.83842,
+"elevation": 5290.0
+},
+{
+"stationTriplet": "726:OR:SNTL",
+"name": "Saddle Mountain",
+"latitude": 45.54475,
+"longitude": -123.37331,
+"elevation": 3090.0
+},
+{
+"stationTriplet": "729:OR:SNTL",
+"name": "Salt Creek Falls",
+"latitude": 43.61193,
+"longitude": -122.11758,
+"elevation": 4220.0
+},
+{
+"stationTriplet": "733:OR:SNTL",
+"name": "Santiam Jct.",
+"latitude": 44.43503,
+"longitude": -121.94502,
+"elevation": 3740.0
+},
+{
+"stationTriplet": "736:OR:SNTL",
+"name": "Schneider Meadows",
+"latitude": 45.00107,
+"longitude": -117.16522,
+"elevation": 5400.0
+},
+{
+"stationTriplet": "743:OR:SNTL",
+"name": "Seine Creek",
+"latitude": 45.52688,
+"longitude": -123.29857,
+"elevation": 2070.0
+},
+{
+"stationTriplet": "745:OR:SNTL",
+"name": "Sevenmile Marsh",
+"latitude": 42.69825,
+"longitude": -122.14165,
+"elevation": 5690.0
+},
+{
+"stationTriplet": "756:OR:SNTL",
+"name": "Silver Creek",
+"latitude": 42.95615,
+"longitude": -121.18123,
+"elevation": 5750.0
+},
+{
+"stationTriplet": "759:OR:SNTL",
+"name": "Silvies",
+"latitude": 42.75333,
+"longitude": -118.68785,
+"elevation": 7000.0
+},
+{
+"stationTriplet": "767:OR:SNTL",
+"name": "Snow Mountain",
+"latitude": 43.94885,
+"longitude": -119.54013,
+"elevation": 6230.0
+},
+{
+"stationTriplet": "789:OR:SNTL",
+"name": "Starr Ridge",
+"latitude": 44.26423,
+"longitude": -119.02162,
+"elevation": 5240.0
+},
+{
+"stationTriplet": "794:OR:SNTL",
+"name": "Strawberry",
+"latitude": 42.12587,
+"longitude": -120.8361,
+"elevation": 5760.0
+},
+{
+"stationTriplet": "800:OR:SNTL",
+"name": "Summer Rim",
+"latitude": 42.6957,
+"longitude": -120.80158,
+"elevation": 7080.0
+},
+{
+"stationTriplet": "801:OR:SNTL",
+"name": "Summit Lake",
+"latitude": 43.44907,
+"longitude": -122.13808,
+"elevation": 5610.0
+},
+{
+"stationTriplet": "810:OR:SNTL",
+"name": "Taylor Butte",
+"latitude": 42.69108,
+"longitude": -121.42592,
+"elevation": 5030.0
+},
+{
+"stationTriplet": "812:OR:SNTL",
+"name": "Taylor Green",
+"latitude": 45.07707,
+"longitude": -117.55067,
+"elevation": 5730.0
+},
+{
+"stationTriplet": "815:OR:SNTL",
+"name": "Three Creeks Meadow",
+"latitude": 44.14425,
+"longitude": -121.64095,
+"elevation": 5680.0
+},
+{
+"stationTriplet": "821:OR:SNTL",
+"name": "Tipton",
+"latitude": 44.65567,
+"longitude": -118.42617,
+"elevation": 5150.0
+},
+{
+"stationTriplet": "873:OR:SNTL",
+"name": "Wolf Creek",
+"latitude": 45.06704,
+"longitude": -118.15185,
+"elevation": 5730.0
+},
+{
+"stationTriplet": "925:OR:SNTL",
+"name": "South Fork Bull Run",
+"latitude": 45.44575,
+"longitude": -122.03125,
+"elevation": 2690.0
+},
+{
+"stationTriplet": "945:OR:SNTL",
+"name": "Gerber Reservoir",
+"latitude": 42.2062,
+"longitude": -121.1334,
+"elevation": 4880.0
+}
+],
+"WA": [
+{
+"stationTriplet": "1011:WA:SNTL",
+"name": "MF Nooksack",
+"latitude": 48.82441,
+"longitude": -121.92947,
+"elevation": 4940.0
+},
+{
+"stationTriplet": "1012:WA:SNTL",
+"name": "Swift Creek",
+"latitude": 46.1638,
+"longitude": -122.18402,
+"elevation": 4440.0
+},
+{
+"stationTriplet": "1043:WA:SNTL",
+"name": "Sentinel Butte",
+"latitude": 48.86133,
+"longitude": -118.39843,
+"elevation": 4680.0
+},
+{
+"stationTriplet": "1068:WA:SNTL",
+"name": "Sawmill Ridge",
+"latitude": 47.15992,
+"longitude": -121.42172,
+"elevation": 4640.0
+},
+{
+"stationTriplet": "1069:WA:SNTL",
+"name": "Lynn Lake",
+"latitude": 47.20172,
+"longitude": -121.77972,
+"elevation": 3900.0
+},
+{
+"stationTriplet": "1080:WA:SNTL",
+"name": "Brown Top",
+"latitude": 48.92753,
+"longitude": -121.19717,
+"elevation": 5850.0
+},
+{
+"stationTriplet": "1085:WA:SNTL",
+"name": "Cayuse Pass",
+"latitude": 46.86956,
+"longitude": -121.53434,
+"elevation": 5260.0
+},
+{
+"stationTriplet": "1104:WA:SNTL",
+"name": "Pepper Creek",
+"latitude": 46.10242,
+"longitude": -121.95555,
+"elevation": 2140.0
+},
+{
+"stationTriplet": "1107:WA:SNTL",
+"name": "Buckinghorse",
+"latitude": 47.7086,
+"longitude": -123.45747,
+"elevation": 4850.0
+},
+{
+"stationTriplet": "1109:WA:SNTL",
+"name": "Calamity",
+"latitude": 45.90362,
+"longitude": -122.21633,
+"elevation": 2510.0
+},
+{
+"stationTriplet": "1126:WA:SNTL",
+"name": "Mt. Tebo",
+"latitude": 47.46061,
+"longitude": -123.41219,
+"elevation": 3380.0
+},
+{
+"stationTriplet": "1129:WA:SNTL",
+"name": "Indian Rock",
+"latitude": 45.99077,
+"longitude": -120.80768,
+"elevation": 5320.0
+},
+{
+"stationTriplet": "1159:WA:SNTL",
+"name": "Gold Axe Camp",
+"latitude": 48.9516,
+"longitude": -118.9864,
+"elevation": 5380.0
+},
+{
+"stationTriplet": "1171:WA:SNTL",
+"name": "Trinity",
+"latitude": 48.07471,
+"longitude": -120.84989,
+"elevation": 2890.0
+},
+{
+"stationTriplet": "1231:WA:SNTL",
+"name": "Satus Pass",
+"latitude": 45.98797,
+"longitude": -120.67734,
+"elevation": 3960.0
+},
+{
+"stationTriplet": "1256:WA:SNTL",
+"name": "Gold Mountain",
+"latitude": 48.19253,
+"longitude": -118.45715,
+"elevation": 4500.0
+},
+{
+"stationTriplet": "1257:WA:SNTL",
+"name": "Skate Creek",
+"latitude": 46.64336,
+"longitude": -121.83044,
+"elevation": 3770.0
+},
+{
+"stationTriplet": "1259:WA:SNTL",
+"name": "Muckamuck",
+"latitude": 48.58526,
+"longitude": -119.86624,
+"elevation": 4470.0
+},
+{
+"stationTriplet": "1263:WA:SNTL",
+"name": "Pinto Rock",
+"latitude": 46.32318,
+"longitude": -121.94219,
+"elevation": 4450.0
+},
+{
+"stationTriplet": "1319:WA:SNTL",
+"name": "Decline Creek",
+"latitude": 48.23594,
+"longitude": -121.455,
+"elevation": 4480.0
+},
+{
+"stationTriplet": "1338:WA:SNTL",
+"name": "Icicle Creek",
+"latitude": 47.59404,
+"longitude": -120.88255,
+"elevation": 4550.0
+},
+{
+"stationTriplet": "1345:WA:SNTL",
+"name": "Deer Pass",
+"latitude": 48.3325,
+"longitude": -121.72133,
+"elevation": 3360.0
+},
+{
+"stationTriplet": "352:WA:SNTL",
+"name": "Blewett Pass",
+"latitude": 47.35037,
+"longitude": -120.6796,
+"elevation": 4240.0
+},
+{
+"stationTriplet": "375:WA:SNTL",
+"name": "Bumping Ridge",
+"latitude": 46.81003,
+"longitude": -121.33058,
+"elevation": 4600.0
+},
+{
+"stationTriplet": "376:WA:SNTL",
+"name": "Bunchgrass Mdw",
+"latitude": 48.68688,
+"longitude": -117.17633,
+"elevation": 5020.0
+},
+{
+"stationTriplet": "418:WA:SNTL",
+"name": "Corral Pass",
+"latitude": 47.01872,
+"longitude": -121.46464,
+"elevation": 5810.0
+},
+{
+"stationTriplet": "420:WA:SNTL",
+"name": "Cougar Mountain",
+"latitude": 47.27666,
+"longitude": -121.67138,
+"elevation": 3210.0
+},
+{
+"stationTriplet": "478:WA:SNTL",
+"name": "Fish Lake",
+"latitude": 47.53565,
+"longitude": -121.08553,
+"elevation": 3440.0
+},
+{
+"stationTriplet": "502:WA:SNTL",
+"name": "Green Lake",
+"latitude": 46.54741,
+"longitude": -121.17093,
+"elevation": 5920.0
+},
+{
+"stationTriplet": "507:WA:SNTL",
+"name": "Grouse Camp",
+"latitude": 47.28107,
+"longitude": -120.48771,
+"elevation": 5390.0
+},
+{
+"stationTriplet": "515:WA:SNTL",
+"name": "Harts Pass",
+"latitude": 48.72047,
+"longitude": -120.6586,
+"elevation": 6490.0
+},
+{
+"stationTriplet": "553:WA:SNTL",
+"name": "June Lake",
+"latitude": 46.14778,
+"longitude": -122.15413,
+"elevation": 3440.0
+},
+{
+"stationTriplet": "591:WA:SNTL",
+"name": "Lone Pine",
+"latitude": 46.27143,
+"longitude": -121.96288,
+"elevation": 3940.0
+},
+{
+"stationTriplet": "599:WA:SNTL",
+"name": "Lost Horse",
+"latitude": 46.35754,
+"longitude": -121.0809,
+"elevation": 5100.0
+},
+{
+"stationTriplet": "606:WA:SNTL",
+"name": "Lyman Lake",
+"latitude": 48.19798,
+"longitude": -120.91678,
+"elevation": 5990.0
+},
+{
+"stationTriplet": "642:WA:SNTL",
+"name": "Morse Lake",
+"latitude": 46.90585,
+"longitude": -121.4827,
+"elevation": 5400.0
+},
+{
+"stationTriplet": "644:WA:SNTL",
+"name": "Moses Mtn",
+"latitude": 48.36166,
+"longitude": -119.08158,
+"elevation": 5470.0
+},
+{
+"stationTriplet": "648:WA:SNTL",
+"name": "Mount Crag",
+"latitude": 47.7637,
+"longitude": -123.026,
+"elevation": 3960.0
+},
+{
+"stationTriplet": "672:WA:SNTL",
+"name": "Olallie Meadows",
+"latitude": 47.37406,
+"longitude": -121.44213,
+"elevation": 4010.0
+},
+{
+"stationTriplet": "679:WA:SNTL",
+"name": "Paradise",
+"latitude": 46.78266,
+"longitude": -121.74767,
+"elevation": 5150.0
+},
+{
+"stationTriplet": "681:WA:SNTL",
+"name": "Park Creek Ridge",
+"latitude": 48.44488,
+"longitude": -120.91551,
+"elevation": 4610.0
+},
+{
+"stationTriplet": "692:WA:SNTL",
+"name": "Pigtail Peak",
+"latitude": 46.62153,
+"longitude": -121.38643,
+"elevation": 5800.0
+},
+{
+"stationTriplet": "699:WA:SNTL",
+"name": "Pope Ridge",
+"latitude": 47.9909,
+"longitude": -120.56622,
+"elevation": 3590.0
+},
+{
+"stationTriplet": "702:WA:SNTL",
+"name": "Potato Hill",
+"latitude": 46.3497,
+"longitude": -121.51415,
+"elevation": 4480.0
+},
+{
+"stationTriplet": "707:WA:SNTL",
+"name": "Quartz Peak",
+"latitude": 47.87927,
+"longitude": -117.08938,
+"elevation": 4710.0
+},
+{
+"stationTriplet": "711:WA:SNTL",
+"name": "Rainy Pass",
+"latitude": 48.51865,
+"longitude": -120.7358,
+"elevation": 4880.0
+},
+{
+"stationTriplet": "728:WA:SNTL",
+"name": "Salmon Meadows",
+"latitude": 48.65518,
+"longitude": -119.8383,
+"elevation": 4460.0
+},
+{
+"stationTriplet": "734:WA:SNTL",
+"name": "Sasse Ridge",
+"latitude": 47.38485,
+"longitude": -121.06323,
+"elevation": 4340.0
+},
+{
+"stationTriplet": "748:WA:SNTL",
+"name": "Sheep Canyon",
+"latitude": 46.19325,
+"longitude": -122.25393,
+"elevation": 3990.0
+},
+{
+"stationTriplet": "776:WA:SNTL",
+"name": "Spencer Meadow",
+"latitude": 46.1795,
+"longitude": -121.92661,
+"elevation": 3400.0
+},
+{
+"stationTriplet": "777:WA:SNTL",
+"name": "Spirit Lake",
+"latitude": 46.26113,
+"longitude": -122.1772,
+"elevation": 3520.0
+},
+{
+"stationTriplet": "788:WA:SNTL",
+"name": "Stampede Pass",
+"latitude": 47.27427,
+"longitude": -121.34162,
+"elevation": 3850.0
+},
+{
+"stationTriplet": "791:WA:SNTL",
+"name": "Stevens Pass",
+"latitude": 47.74607,
+"longitude": -121.09288,
+"elevation": 3940.0
+},
+{
+"stationTriplet": "804:WA:SNTL",
+"name": "Surprise Lakes",
+"latitude": 46.09497,
+"longitude": -121.76345,
+"elevation": 4280.0
+},
+{
+"stationTriplet": "817:WA:SNTL",
+"name": "Thunder Basin",
+"latitude": 48.52753,
+"longitude": -120.9895,
+"elevation": 4310.0
+},
+{
+"stationTriplet": "824:WA:SNTL",
+"name": "Touchet",
+"latitude": 46.11868,
+"longitude": -117.8505,
+"elevation": 5520.0
+},
+{
+"stationTriplet": "832:WA:SNTL",
+"name": "Trough",
+"latitude": 47.23328,
+"longitude": -120.29412,
+"elevation": 5480.0
+},
+{
+"stationTriplet": "841:WA:SNTL",
+"name": "Upper Wheeler",
+"latitude": 47.28734,
+"longitude": -120.37015,
+"elevation": 4330.0
+},
+{
+"stationTriplet": "863:WA:SNTL",
+"name": "White Pass E.S.",
+"latitude": 46.64142,
+"longitude": -121.38153,
+"elevation": 4440.0
+},
+{
+"stationTriplet": "897:WA:SNTL",
+"name": "Meadows Pass",
+"latitude": 47.28312,
+"longitude": -121.47197,
+"elevation": 3230.0
+},
+{
+"stationTriplet": "898:WA:SNTL",
+"name": "Mount Gardner",
+"latitude": 47.35768,
+"longitude": -121.56812,
+"elevation": 2930.0
+},
+{
+"stationTriplet": "899:WA:SNTL",
+"name": "Tinkham Creek",
+"latitude": 47.33198,
+"longitude": -121.46975,
+"elevation": 3000.0
+},
+{
+"stationTriplet": "908:WA:SNTL",
+"name": "Alpine Meadows",
+"latitude": 47.77957,
+"longitude": -121.69847,
+"elevation": 3500.0
+},
+{
+"stationTriplet": "909:WA:SNTL",
+"name": "Wells Creek",
+"latitude": 48.8661,
+"longitude": -121.78976,
+"elevation": 4040.0
+},
+{
+"stationTriplet": "910:WA:SNTL",
+"name": "Elbow Lake",
+"latitude": 48.69092,
+"longitude": -121.90893,
+"elevation": 3050.0
+},
+{
+"stationTriplet": "911:WA:SNTL",
+"name": "Rex River",
+"latitude": 47.30218,
+"longitude": -121.60475,
+"elevation": 3810.0
+},
+{
+"stationTriplet": "912:WA:SNTL",
+"name": "Skookum Creek",
+"latitude": 47.68433,
+"longitude": -121.61007,
+"elevation": 3320.0
+},
+{
+"stationTriplet": "928:WA:SNTL",
+"name": "Huckleberry Creek",
+"latitude": 47.06565,
+"longitude": -121.58778,
+"elevation": 2250.0
+},
+{
+"stationTriplet": "941:WA:SNTL",
+"name": "Mowich",
+"latitude": 46.92833,
+"longitude": -121.95232,
+"elevation": 3170.0
+},
+{
+"stationTriplet": "942:WA:SNTL",
+"name": "Burnt Mountain",
+"latitude": 47.0444,
+"longitude": -121.94032,
+"elevation": 4160.0
+},
+{
+"stationTriplet": "943:WA:SNTL",
+"name": "Dungeness",
+"latitude": 47.8722,
+"longitude": -123.07879,
+"elevation": 3990.0
+},
+{
+"stationTriplet": "974:WA:SNTL",
+"name": "Waterhole",
+"latitude": 47.94485,
+"longitude": -123.42594,
+"elevation": 5010.0
+},
+{
+"stationTriplet": "975:WA:SNTL",
+"name": "Swamp Creek",
+"latitude": 48.57142,
+"longitude": -120.78267,
+"elevation": 3930.0
+},
+{
+"stationTriplet": "984:WA:SNTL",
+"name": "Spruce Springs",
+"latitude": 46.18287,
+"longitude": -117.54155,
+"elevation": 5690.0
+},
+{
+"stationTriplet": "985:WA:SNTL",
+"name": "Sourdough Gulch",
+"latitude": 46.23713,
+"longitude": -117.39435,
+"elevation": 3960.0
+},
+{
+"stationTriplet": "990:WA:SNTL",
+"name": "Beaver Pass",
+"latitude": 48.8793,
+"longitude": -121.2555,
+"elevation": 3630.0
+},
+{
+"stationTriplet": "991:WA:SNTL",
+"name": "Hozomeen Camp",
+"latitude": 48.98075,
+"longitude": -121.07976,
+"elevation": 1680.0
+},
+{
+"stationTriplet": "998:WA:SNTL",
+"name": "Easy Pass",
+"latitude": 48.85933,
+"longitude": -121.43895,
+"elevation": 5280.0
+},
+{
+"stationTriplet": "999:WA:SNTL",
+"name": "Marten Ridge",
+"latitude": 48.76292,
+"longitude": -121.69823,
+"elevation": 3520.0
+}
+],
+"CA": [
+{
+"stationTriplet": "1049:CA:SNTL",
+"name": "Forestdale Creek",
+"latitude": 38.68245,
+"longitude": -119.9597,
+"elevation": 8050.0
+},
+{
+"stationTriplet": "1050:CA:SNTL",
+"name": "Horse Meadow",
+"latitude": 38.83652,
+"longitude": -119.88732,
+"elevation": 8580.0
+},
+{
+"stationTriplet": "1051:CA:SNTL",
+"name": "Burnside Lake",
+"latitude": 38.71943,
+"longitude": -119.8942,
+"elevation": 8180.0
+},
+{
+"stationTriplet": "1052:CA:SNTL",
+"name": "Summit Meadow",
+"latitude": 38.39747,
+"longitude": -119.53522,
+"elevation": 9360.0
+},
+{
+"stationTriplet": "1067:CA:SNTL",
+"name": "Carson Pass",
+"latitude": 38.6927,
+"longitude": -120.0022,
+"elevation": 8360.0
+},
+{
+"stationTriplet": "1258:CA:SNTL",
+"name": "State Line",
+"latitude": 41.98609,
+"longitude": -120.71574,
+"elevation": 5690.0
+},
+{
+"stationTriplet": "1277:CA:SNTL",
+"name": "Fredonyer Peak",
+"latitude": 40.68799,
+"longitude": -120.60805,
+"elevation": 7220.0
+},
+{
+"stationTriplet": "1317:CA:SNTL",
+"name": "Willow Flat CA",
+"latitude": 38.27203,
+"longitude": -119.45124,
+"elevation": 8220.0
+},
+{
+"stationTriplet": "1331:CA:SNTL",
+"name": "Lost Lakes",
+"latitude": 38.64745,
+"longitude": -119.95141,
+"elevation": 8640.0
+},
+{
+"stationTriplet": "301:CA:SNTL",
+"name": "Adin Mtn",
+"latitude": 41.23583,
+"longitude": -120.79192,
+"elevation": 6170.0
+},
+{
+"stationTriplet": "356:CA:SNTL",
+"name": "Blue Lakes",
+"latitude": 38.60801,
+"longitude": -119.92455,
+"elevation": 8060.0
+},
+{
+"stationTriplet": "391:CA:SNTL",
+"name": "Cedar Pass",
+"latitude": 41.58216,
+"longitude": -120.30253,
+"elevation": 7060.0
+},
+{
+"stationTriplet": "428:CA:SNTL",
+"name": "Css Lab",
+"latitude": 39.32565,
+"longitude": -120.36807,
+"elevation": 6890.0
+},
+{
+"stationTriplet": "446:CA:SNTL",
+"name": "Dismal Swamp",
+"latitude": 41.99127,
+"longitude": -120.18033,
+"elevation": 7370.0
+},
+{
+"stationTriplet": "462:CA:SNTL",
+"name": "Ebbetts Pass",
+"latitude": 38.5497,
+"longitude": -119.80468,
+"elevation": 8660.0
+},
+{
+"stationTriplet": "463:CA:SNTL",
+"name": "Echo Peak",
+"latitude": 38.849,
+"longitude": -120.0795,
+"elevation": 7650.0
+},
+{
+"stationTriplet": "473:CA:SNTL",
+"name": "Fallen Leaf",
+"latitude": 38.93403,
+"longitude": -120.0545,
+"elevation": 6250.0
+},
+{
+"stationTriplet": "508:CA:SNTL",
+"name": "Hagans Meadow",
+"latitude": 38.8519,
+"longitude": -119.9374,
+"elevation": 7740.0
+},
+{
+"stationTriplet": "518:CA:SNTL",
+"name": "Heavenly Valley",
+"latitude": 38.92431,
+"longitude": -119.91641,
+"elevation": 8540.0
+},
+{
+"stationTriplet": "539:CA:SNTL",
+"name": "Independence Camp",
+"latitude": 39.45269,
+"longitude": -120.29367,
+"elevation": 6970.0
+},
+{
+"stationTriplet": "540:CA:SNTL",
+"name": "Independence Creek",
+"latitude": 39.49001,
+"longitude": -120.28226,
+"elevation": 6440.0
+},
+{
+"stationTriplet": "541:CA:SNTL",
+"name": "Independence Lake",
+"latitude": 39.42752,
+"longitude": -120.31342,
+"elevation": 8340.0
+},
+{
+"stationTriplet": "574:CA:SNTL",
+"name": "Leavitt Lake",
+"latitude": 38.27594,
+"longitude": -119.61281,
+"elevation": 9600.0
+},
+{
+"stationTriplet": "575:CA:SNTL",
+"name": "Leavitt Meadows",
+"latitude": 38.30367,
+"longitude": -119.55111,
+"elevation": 7200.0
+},
+{
+"stationTriplet": "587:CA:SNTL",
+"name": "Lobdell Lake",
+"latitude": 38.43745,
+"longitude": -119.36572,
+"elevation": 9260.0
+},
+{
+"stationTriplet": "633:CA:SNTL",
+"name": "Monitor Pass",
+"latitude": 38.6683,
+"longitude": -119.6087,
+"elevation": 8320.0
+},
+{
+"stationTriplet": "697:CA:SNTL",
+"name": "Poison Flat",
+"latitude": 38.50576,
+"longitude": -119.62624,
+"elevation": 7730.0
+},
+{
+"stationTriplet": "724:CA:SNTL",
+"name": "Rubicon #2",
+"latitude": 38.99927,
+"longitude": -120.13139,
+"elevation": 7560.0
+},
+{
+"stationTriplet": "771:CA:SNTL",
+"name": "Sonora Pass",
+"latitude": 38.31021,
+"longitude": -119.6003,
+"elevation": 8770.0
+},
+{
+"stationTriplet": "778:CA:SNTL",
+"name": "Spratt Creek",
+"latitude": 38.66627,
+"longitude": -119.81741,
+"elevation": 6060.0
+},
+{
+"stationTriplet": "784:CA:SNTL",
+"name": "Palisades Tahoe",
+"latitude": 39.18986,
+"longitude": -120.26576,
+"elevation": 8010.0
+},
+{
+"stationTriplet": "809:CA:SNTL",
+"name": "Tahoe City Cross",
+"latitude": 39.17162,
+"longitude": -120.15362,
+"elevation": 6760.0
+},
+{
+"stationTriplet": "834:CA:SNTL",
+"name": "Truckee #2",
+"latitude": 39.30087,
+"longitude": -120.18407,
+"elevation": 6500.0
+},
+{
+"stationTriplet": "846:CA:SNTL",
+"name": "Virginia Lakes Ridge",
+"latitude": 38.07298,
+"longitude": -119.23433,
+"elevation": 9400.0
+},
+{
+"stationTriplet": "848:CA:SNTL",
+"name": "Ward Creek #3",
+"latitude": 39.13545,
+"longitude": -120.21865,
+"elevation": 6750.0
+},
+{
+"stationTriplet": "977:CA:SNTL",
+"name": "Crowder Flat",
+"latitude": 41.89318,
+"longitude": -120.75202,
+"elevation": 5180.0
+}
+],
+"ID": [
+{
+"stationTriplet": "1016:ID:SNTL",
+"name": "Long Valley",
+"latitude": 44.78835,
+"longitude": -116.08878,
+"elevation": 4890.0
+},
+{
+"stationTriplet": "1053:ID:SNTL",
+"name": "Myrtle Creek",
+"latitude": 48.72263,
+"longitude": -116.46312,
+"elevation": 3540.0
+},
+{
+"stationTriplet": "1081:ID:SNTL",
+"name": "Ragged Mountain",
+"latitude": 47.85583,
+"longitude": -117.03667,
+"elevation": 4210.0
+},
+{
+"stationTriplet": "1142:ID:SNTL",
+"name": "Pierce R.S.",
+"latitude": 46.49597,
+"longitude": -115.7957,
+"elevation": 3080.0
+},
+{
+"stationTriplet": "1299:ID:SNTL",
+"name": "Pebble Creek",
+"latitude": 42.7674,
+"longitude": -112.10648,
+"elevation": 6520.0
+},
+{
+"stationTriplet": "1305:ID:SNTL",
+"name": "Fish Ck",
+"latitude": 43.55545,
+"longitude": -113.71931,
+"elevation": 6380.0
+},
+{
+"stationTriplet": "1306:ID:SNTL",
+"name": "Couch Summit",
+"latitude": 43.51762,
+"longitude": -114.80214,
+"elevation": 6780.0
+},
+{
+"stationTriplet": "1347:ID:SNTL",
+"name": "Mahogany Creek",
+"latitude": 44.18159,
+"longitude": -113.74488,
+"elevation": 8390.0
+},
+{
+"stationTriplet": "1354:ID:SNTL",
+"name": "Perreau Meadows",
+"latitude": 45.13426,
+"longitude": -114.06693,
+"elevation": 8580.0
+},
+{
+"stationTriplet": "2029:ID:SNTL",
+"name": "Reynolds Creek",
+"latitude": 43.28863,
+"longitude": -116.8431,
+"elevation": 5590.0
+},
+{
+"stationTriplet": "306:ID:SNTL",
+"name": "Atlanta Summit",
+"latitude": 43.7569,
+"longitude": -115.23907,
+"elevation": 7570.0
+},
+{
+"stationTriplet": "312:ID:SNTL",
+"name": "Banner Summit",
+"latitude": 44.30342,
+"longitude": -115.23447,
+"elevation": 7040.0
+},
+{
+"stationTriplet": "319:ID:SNTL",
+"name": "Bear Basin",
+"latitude": 44.95222,
+"longitude": -116.14293,
+"elevation": 5350.0
+},
+{
+"stationTriplet": "320:ID:SNTL",
+"name": "Bear Canyon",
+"latitude": 43.74367,
+"longitude": -113.93797,
+"elevation": 7920.0
+},
+{
+"stationTriplet": "323:ID:SNTL",
+"name": "Bear Mountain",
+"latitude": 48.30583,
+"longitude": -116.07444,
+"elevation": 5460.0
+},
+{
+"stationTriplet": "324:ID:SNTL",
+"name": "Bear Saddle",
+"latitude": 44.60533,
+"longitude": -116.98097,
+"elevation": 6170.0
+},
+{
+"stationTriplet": "338:ID:SNTL",
+"name": "Big Creek Summit",
+"latitude": 44.62621,
+"longitude": -115.79561,
+"elevation": 6550.0
+},
+{
+"stationTriplet": "359:ID:SNTL",
+"name": "Bostetter R.S.",
+"latitude": 42.16442,
+"longitude": -114.19272,
+"elevation": 7530.0
+},
+{
+"stationTriplet": "370:ID:SNTL",
+"name": "Brundage Reservoir",
+"latitude": 45.04315,
+"longitude": -116.13253,
+"elevation": 6280.0
+},
+{
+"stationTriplet": "382:ID:SNTL",
+"name": "Camas Creek Divide",
+"latitude": 43.26548,
+"longitude": -115.3453,
+"elevation": 5720.0
+},
+{
+"stationTriplet": "411:ID:SNTL",
+"name": "Cool Creek",
+"latitude": 46.76361,
+"longitude": -115.29528,
+"elevation": 6320.0
+},
+{
+"stationTriplet": "423:ID:SNTL",
+"name": "Cozy Cove",
+"latitude": 44.28846,
+"longitude": -115.65508,
+"elevation": 5410.0
+},
+{
+"stationTriplet": "424:ID:SNTL",
+"name": "Crab Creek",
+"latitude": 44.437,
+"longitude": -111.99384,
+"elevation": 6870.0
+},
+{
+"stationTriplet": "425:ID:SNTL",
+"name": "Crater Meadows",
+"latitude": 46.56394,
+"longitude": -115.28903,
+"elevation": 5960.0
+},
+{
+"stationTriplet": "439:ID:SNTL",
+"name": "Deadwood Summit",
+"latitude": 44.54492,
+"longitude": -115.56386,
+"elevation": 6990.0
+},
+{
+"stationTriplet": "450:ID:SNTL",
+"name": "Dollarhide Summit",
+"latitude": 43.6025,
+"longitude": -114.67417,
+"elevation": 8390.0
+},
+{
+"stationTriplet": "466:ID:SNTL",
+"name": "Elk Butte",
+"latitude": 46.83998,
+"longitude": -116.12233,
+"elevation": 5680.0
+},
+{
+"stationTriplet": "471:ID:SNTL",
+"name": "Emigrant Summit",
+"latitude": 42.36055,
+"longitude": -111.56085,
+"elevation": 7390.0
+},
+{
+"stationTriplet": "484:ID:SNTL",
+"name": "Franklin Basin",
+"latitude": 42.0505,
+"longitude": -111.6012,
+"elevation": 8140.0
+},
+{
+"stationTriplet": "489:ID:SNTL",
+"name": "Galena",
+"latitude": 43.87722,
+"longitude": -114.6725,
+"elevation": 7470.0
+},
+{
+"stationTriplet": "490:ID:SNTL",
+"name": "Galena Summit",
+"latitude": 43.87497,
+"longitude": -114.71363,
+"elevation": 8790.0
+},
+{
+"stationTriplet": "492:ID:SNTL",
+"name": "Garfield R.S.",
+"latitude": 43.6104,
+"longitude": -113.9308,
+"elevation": 6580.0
+},
+{
+"stationTriplet": "493:ID:SNTL",
+"name": "Giveout",
+"latitude": 42.4132,
+"longitude": -111.1663,
+"elevation": 6940.0
+},
+{
+"stationTriplet": "496:ID:SNTL",
+"name": "Graham Guard Sta.",
+"latitude": 43.9538,
+"longitude": -115.27387,
+"elevation": 5690.0
+},
+{
+"stationTriplet": "520:ID:SNTL",
+"name": "Hemlock Butte",
+"latitude": 46.48111,
+"longitude": -115.63361,
+"elevation": 5800.0
+},
+{
+"stationTriplet": "524:ID:SNTL",
+"name": "Hilts Creek",
+"latitude": 44.01896,
+"longitude": -113.47242,
+"elevation": 8090.0
+},
+{
+"stationTriplet": "534:ID:SNTL",
+"name": "Howell Canyon",
+"latitude": 42.32029,
+"longitude": -113.61587,
+"elevation": 8010.0
+},
+{
+"stationTriplet": "535:ID:SNTL",
+"name": "Humboldt Gulch",
+"latitude": 47.53178,
+"longitude": -115.77643,
+"elevation": 4260.0
+},
+{
+"stationTriplet": "537:ID:SNTL",
+"name": "Hyndman",
+"latitude": 43.71077,
+"longitude": -114.15894,
+"elevation": 7590.0
+},
+{
+"stationTriplet": "546:ID:SNTL",
+"name": "Island Park",
+"latitude": 44.4203,
+"longitude": -111.38512,
+"elevation": 6300.0
+},
+{
+"stationTriplet": "550:ID:SNTL",
+"name": "Jackson Peak",
+"latitude": 44.05092,
+"longitude": -115.44322,
+"elevation": 7060.0
+},
+{
+"stationTriplet": "588:ID:SNTL",
+"name": "Lolo Pass",
+"latitude": 46.63448,
+"longitude": -114.58072,
+"elevation": 5280.0
+},
+{
+"stationTriplet": "594:ID:SNTL",
+"name": "Lookout",
+"latitude": 47.45749,
+"longitude": -115.70457,
+"elevation": 5180.0
+},
+{
+"stationTriplet": "600:ID:SNTL",
+"name": "Lost Lake",
+"latitude": 47.0809,
+"longitude": -115.9604,
+"elevation": 6090.0
+},
+{
+"stationTriplet": "601:ID:SNTL",
+"name": "Lost-Wood Divide",
+"latitude": 43.82441,
+"longitude": -114.26404,
+"elevation": 7870.0
+},
+{
+"stationTriplet": "610:ID:SNTL",
+"name": "Magic Mountain",
+"latitude": 42.18071,
+"longitude": -114.28665,
+"elevation": 6940.0
+},
+{
+"stationTriplet": "620:ID:SNTL",
+"name": "Meadow Lake",
+"latitude": 44.43655,
+"longitude": -113.31815,
+"elevation": 9190.0
+},
+{
+"stationTriplet": "623:ID:SNTL",
+"name": "Mica Creek",
+"latitude": 47.15045,
+"longitude": -116.26643,
+"elevation": 4480.0
+},
+{
+"stationTriplet": "627:ID:SNTL",
+"name": "Mill Creek Summit",
+"latitude": 44.47212,
+"longitude": -114.48992,
+"elevation": 8780.0
+},
+{
+"stationTriplet": "636:ID:SNTL",
+"name": "Moonshine",
+"latitude": 44.41478,
+"longitude": -113.39814,
+"elevation": 7490.0
+},
+{
+"stationTriplet": "637:ID:SNTL",
+"name": "Mores Creek Summit",
+"latitude": 43.932,
+"longitude": -115.66588,
+"elevation": 6090.0
+},
+{
+"stationTriplet": "638:ID:SNTL",
+"name": "Moose Creek",
+"latitude": 45.67008,
+"longitude": -113.95315,
+"elevation": 6170.0
+},
+{
+"stationTriplet": "639:ID:SNTL",
+"name": "Morgan Creek",
+"latitude": 44.84237,
+"longitude": -114.26871,
+"elevation": 7620.0
+},
+{
+"stationTriplet": "645:ID:SNTL",
+"name": "Mosquito Ridge",
+"latitude": 48.05726,
+"longitude": -116.23055,
+"elevation": 5270.0
+},
+{
+"stationTriplet": "650:ID:SNTL",
+"name": "Mountain Meadows",
+"latitude": 45.69694,
+"longitude": -115.22972,
+"elevation": 6340.0
+},
+{
+"stationTriplet": "654:ID:SNTL",
+"name": "Mud Flat",
+"latitude": 42.6004,
+"longitude": -116.55925,
+"elevation": 5750.0
+},
+{
+"stationTriplet": "677:ID:SNTL",
+"name": "Oxford Spring",
+"latitude": 42.26024,
+"longitude": -112.12523,
+"elevation": 6790.0
+},
+{
+"stationTriplet": "695:ID:SNTL",
+"name": "Pine Creek Pass",
+"latitude": 43.56998,
+"longitude": -111.21157,
+"elevation": 6710.0
+},
+{
+"stationTriplet": "704:ID:SNTL",
+"name": "Prairie",
+"latitude": 43.50513,
+"longitude": -115.573,
+"elevation": 4800.0
+},
+{
+"stationTriplet": "735:ID:SNTL",
+"name": "Savage Pass",
+"latitude": 46.46633,
+"longitude": -114.63333,
+"elevation": 6170.0
+},
+{
+"stationTriplet": "738:ID:SNTL",
+"name": "Schweitzer Basin",
+"latitude": 48.37428,
+"longitude": -116.63917,
+"elevation": 6090.0
+},
+{
+"stationTriplet": "740:ID:SNTL",
+"name": "Secesh Summit",
+"latitude": 45.18848,
+"longitude": -115.97152,
+"elevation": 6530.0
+},
+{
+"stationTriplet": "741:ID:SNTL",
+"name": "Sedgwick Peak",
+"latitude": 42.52463,
+"longitude": -111.95632,
+"elevation": 7800.0
+},
+{
+"stationTriplet": "747:ID:SNTL",
+"name": "Shanghi Summit",
+"latitude": 46.56603,
+"longitude": -115.74216,
+"elevation": 4590.0
+},
+{
+"stationTriplet": "749:ID:SNTL",
+"name": "Sheep Mtn.",
+"latitude": 43.2103,
+"longitude": -111.68792,
+"elevation": 6630.0
+},
+{
+"stationTriplet": "752:ID:SNTL",
+"name": "Sherwin",
+"latitude": 46.95028,
+"longitude": -116.33972,
+"elevation": 3190.0
+},
+{
+"stationTriplet": "761:ID:SNTL",
+"name": "Slug Creek Divide",
+"latitude": 42.56248,
+"longitude": -111.29797,
+"elevation": 7240.0
+},
+{
+"stationTriplet": "769:ID:SNTL",
+"name": "Soldier R.S.",
+"latitude": 43.48407,
+"longitude": -114.82692,
+"elevation": 5780.0
+},
+{
+"stationTriplet": "770:ID:SNTL",
+"name": "Somsen Ranch",
+"latitude": 42.95275,
+"longitude": -111.35933,
+"elevation": 6830.0
+},
+{
+"stationTriplet": "774:ID:SNTL",
+"name": "South Mtn.",
+"latitude": 42.76476,
+"longitude": -116.90029,
+"elevation": 6650.0
+},
+{
+"stationTriplet": "782:ID:SNTL",
+"name": "Puhi Flat",
+"latitude": 44.77091,
+"longitude": -116.24805,
+"elevation": 6240.0
+},
+{
+"stationTriplet": "792:ID:SNTL",
+"name": "Stickney Mill",
+"latitude": 43.86117,
+"longitude": -114.20902,
+"elevation": 7440.0
+},
+{
+"stationTriplet": "803:ID:SNTL",
+"name": "Sunset",
+"latitude": 47.55545,
+"longitude": -115.82422,
+"elevation": 5570.0
+},
+{
+"stationTriplet": "805:ID:SNTL",
+"name": "Swede Peak",
+"latitude": 43.626,
+"longitude": -113.96887,
+"elevation": 7640.0
+},
+{
+"stationTriplet": "830:ID:SNTL",
+"name": "Trinity Mtn.",
+"latitude": 43.62903,
+"longitude": -115.43818,
+"elevation": 7790.0
+},
+{
+"stationTriplet": "845:ID:SNTL",
+"name": "Vienna Mine",
+"latitude": 43.79942,
+"longitude": -114.85273,
+"elevation": 8930.0
+},
+{
+"stationTriplet": "855:ID:SNTL",
+"name": "West Branch",
+"latitude": 45.0722,
+"longitude": -116.45413,
+"elevation": 5590.0
+},
+{
+"stationTriplet": "860:ID:SNTL",
+"name": "White Elephant",
+"latitude": 44.53267,
+"longitude": -111.41085,
+"elevation": 7670.0
+},
+{
+"stationTriplet": "867:ID:SNTL",
+"name": "Wildhorse Divide",
+"latitude": 42.75743,
+"longitude": -112.47783,
+"elevation": 6480.0
+},
+{
+"stationTriplet": "871:ID:SNTL",
+"name": "Wilson Creek",
+"latitude": 42.01257,
+"longitude": -115.00278,
+"elevation": 7110.0
+},
+{
+"stationTriplet": "895:ID:SNTL",
+"name": "Chocolate Gulch",
+"latitude": 43.7685,
+"longitude": -114.41812,
+"elevation": 6310.0
+},
+{
+"stationTriplet": "915:ID:SNTL",
+"name": "Schwartz Lake",
+"latitude": 44.84618,
+"longitude": -113.83732,
+"elevation": 8620.0
+},
+{
+"stationTriplet": "926:ID:SNTL",
+"name": "Smiley Mountain",
+"latitude": 43.72718,
+"longitude": -113.83402,
+"elevation": 9540.0
+},
+{
+"stationTriplet": "978:ID:SNTL",
+"name": "Bogus Basin",
+"latitude": 43.76377,
+"longitude": -116.09685,
+"elevation": 6370.0
+},
+{
+"stationTriplet": "979:ID:SNTL",
+"name": "Van Wyck",
+"latitude": 44.37665,
+"longitude": -116.3366,
+"elevation": 4960.0
+},
+{
+"stationTriplet": "988:ID:SNTL",
+"name": "Hidden Lake",
+"latitude": 48.89368,
+"longitude": -116.75743,
+"elevation": 5000.0
+},
+{
+"stationTriplet": "989:ID:SNTL",
+"name": "Moscow Mountain",
+"latitude": 46.805,
+"longitude": -116.8535,
+"elevation": 4700.0
+}
+]
+}

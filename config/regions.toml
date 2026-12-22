@@ -1,0 +1,33 @@
+# One block per region. Every resort names its region.
+#
+# Snow-to-liquid ratio (slr): ratio = base + (28 - temp_F) * per_degree, kept between min and max.
+#   PNW keeps Jordan's original Cascade numbers exactly.
+#   Colorado: high-elevation continental snow is much drier (typically 13-15:1, 20:1+ in cold storms),
+#   so the curve starts higher and is allowed to reach 25:1.
+# gauge_slr: the ratio used to turn SNOTEL gauge water into new snow (same form, anchored at 30 F).
+# if_unknown: ratio used when no temperature is available.
+# dry_bonus_ratio: a day's median ratio at or above this earns the "dry snow" bonus in the powder grade.
+# map_box: [north, south, west, east] for the weather maps. Colorado is wider than the I-70 resorts
+#   so storms show on radar before they arrive.
+
+[pnw]
+name = "Pacific Northwest"
+short = "PNW"
+tz = "America/Los_Angeles"
+tz_label = "Pacific"
+snotel_states = ["OR", "WA", "ID", "CA"]
+map_box = [49.10, 41.00, -124.70, -114.90]
+slr = { base = 10.0, per_degree = 0.6, min = 6.0, max = 20.0, if_unknown = 10.0 }
+gauge_slr = { base = 8.0, per_degree = 0.3, min = 6.0, max = 13.0, if_unknown = 10.0 }
+dry_bonus_ratio = 13
+
+[colorado]
+name = "Colorado I-70"
+short = "Colorado"
+tz = "America/Denver"
+tz_label = "Mountain"
+snotel_states = ["CO"]
+map_box = [41.00, 38.40, -108.80, -104.60]
+slr = { base = 13.0, per_degree = 0.7, min = 8.0, max = 25.0, if_unknown = 13.0 }
+gauge_slr = { base = 11.0, per_degree = 0.4, min = 8.0, max = 18.0, if_unknown = 13.0 }
+dry_bonus_ratio = 17

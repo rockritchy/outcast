@@ -1,0 +1,10 @@
+# Site-wide settings.
+title = "Outcast"
+# Public address of the site (used in email text).
+site_url = "https://rockritchy.github.io/outcast/"
+# The forecast workflow and emails stop on this date (local date in each region). One value, change it here.
+season_end = "2027-04-15"
+# Powder alert threshold, inches of snow overnight (5 PM to 9 AM).
+powder_inches = 8.0
+# Favorites every device starts with (resort ids). Each device can add or remove its own on top.
+default_favorites = ["skibowl", "timberline", "hood-meadows"]
