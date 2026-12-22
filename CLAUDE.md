@@ -179,6 +179,8 @@ All work is cloud-based: edit this repo from any device; nothing depends on a lo
   change without notice; the build then warns and carries on.
 - Landing page (owner, 2026-12-22): every visit, the logo and the Today tab open on Favorites. The last list picked is
   not remembered between visits.
+- Map page (owner, 2026-12-22): the button rows above and below the map are exactly as wide as the map (from 700 px;
+  phones scroll the row sideways). No "add to home screen" instructions on the site.
 - Resort page order (owner, 2026-12-22): main day info, Next 10 days (with its own Base / Mid / Summit
   switch), Up the mountain, Temperature and wind, Snow summary, Next 72 hours, Snow piling up, 30 days of
   snow, Safety check, then everything else. Keep this order.
