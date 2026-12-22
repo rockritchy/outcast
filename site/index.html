@@ -349,6 +349,8 @@ a.buy.alt{background:var(--bg);color:var(--ink);box-shadow:none;border:1px solid
 .bk small::after{content:none!important}
 .tbc .tl{white-space:nowrap;letter-spacing:-.2px}
 /* travel notices, suggestion, drive times */
+.herobtns{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin-bottom:10px}.hdrive{display:flex;align-items:center;gap:9px;border:0;border-radius:20px;padding:5px 14px 5px 11px;background:rgba(0,0,0,.5);color:#fff;font:500 14px/1.25 Archivo,system-ui,sans-serif;text-align:left;cursor:pointer}.hdrive svg{width:24px;height:24px;flex:none;color:#7fd8bf}.hdrive b{font-weight:800}.hdrive small{display:block;font-size:12.5px;color:#d5e4ec}
+.lv{display:grid;grid-template-columns:6em 1fr;gap:2px 8px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}.lv b{font-size:17px;white-space:nowrap}.lv small{grid-column:2;color:var(--mute)}
 .alert.travel{margin-top:10px}.alert.travel span{display:block;font-weight:500}.alert.travel.soft{background:rgba(0,0,0,.5);color:#fff}.alert.travel.soft svg path:first-child{fill:#fff}.alert.travel.soft svg path:last-child{fill:#173a2e}.alert.travel b.sub{display:inline;font-size:inherit}.alert.travel b.sub::after{content:none}.card h2+.views{margin-top:10px}.alert.travel.shut{background:#c81e35;color:#fff}
 .call{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:1px 9px;font:800 12px/1.5 Archivo,system-ui,sans-serif;white-space:nowrap}.call i{width:8px;height:8px;border-radius:50%;background:#13866c}.call.c-maybe i{background:#f2a516}.call.c-no i{background:#c81e35}
 .dc .call{margin-top:4px}.ibig .call{font-size:20px;padding:4px 16px}.ibig .call i{width:12px;height:12px}
@@ -581,8 +583,9 @@ async function saveStart(lat,lon,msg){
   if(!Object.keys(d).length)throw 0;
   START={d};lsSet('outcast-start',START);
 }
-function startSheet(){
-  return {t:'Drive times',s:`From ${startName()}`,h:`<p>Drive times cover the Northwest resorts only.</p>
+function startSheet(r){
+  const v=r&&driveOf(r),D=v?r.days.filter(d=>!d.past&&d.date>tday(r)).slice(0,3):[];
+  return {t:'Drive times',s:`From ${startName()}`,h:`${v?`<p style="font-size:17px;font-weight:650">${esc(r.name)}: ${hm(v[0])}, ${v[1]} miles</p>${D.map(d=>{const l=leaveBy(r,d);return `<div class="lv"><span>${dname(d.date)} ${dnum(d.date)}</span><b>Leave by ${l.t}</b><small>${l.slow?`${hm(l.mins)} with extra time for snow`:hm(l.mins)}</small></div>`}).join('')}`:''}<p>Drive times cover the Northwest resorts only.</p>
   <h3>Where do you start?</h3><form class="sform" data-sform><input type="text" name="q" autocomplete="off" placeholder="Address, cross streets or ZIP code" aria-label="Start point"><button type="submit" class="cbtn">Find</button></form>
   <div class="sbtns"><button type="button" class="cbtn alt" data-shere>Use my location</button>${START?'<button type="button" class="cbtn alt" data-sreset>Use downtown Portland</button>':''}</div><div id="smsg" role="status"></div>
   <h3>Be parked by</h3><div class="pd" role="group" aria-label="Be parked by">${['7:30','8:00','8:30','9:00','10:00'].map(t=>`<button type="button" data-sarr="${t}" aria-pressed="${t===ARRIVE}">${t} AM</button>`).join('')}</div>
@@ -650,12 +653,13 @@ function hero(r){
   return `<div class="hero" style="--sky:${SKY[mode]}">${mode==='snow'?flakes(innerWidth<700?45:90):''}<div class="art">${scene(r.id,mode)}</div><div class="wrap"><div>
   <div class="now-line">${icon(codeKind(now.code))}<span>${esc(WX[now.code]||'Now')} · ${now.temp??'–'}°F</span></div>
   <h1>${esc(r.name)}</h1><p class="sub">${esc(regionOf(r).name)} · forecast at ${ft(r.point_ft)} · days and hours in ${esc(r.tz_label||'local')} time</p>
-  ${r.stale?`<div class="stale">This resort didn't update this time. Showing the forecast from ${esc(fmtLocal(r.generated_local))}.</div>`:''}<button type="button" class="fav" data-fav="${esc(r.id)}" aria-pressed="${FAVS.has(r.id)}">${FAVS.has(r.id)?'★ Favorite':'☆ Add to favorites'}</button>
+  ${r.stale?`<div class="stale">This resort didn't update this time. Showing the forecast from ${esc(fmtLocal(r.generated_local))}.</div>`:''}<div class="herobtns"><button type="button" class="fav" data-fav="${esc(r.id)}" aria-pressed="${FAVS.has(r.id)}">${FAVS.has(r.id)?'★ Favorite':'☆ Add to favorites'}</button>${heroDrive(r)}</div>
   ${elevPicker(r)}
   <button type="button" class="big" ${ti('bucket:next_1_5')} aria-label="${Math.round(nx.snow)} inches in the next 5 days, details">${Math.round(nx.snow)}<span>"</span></button><div class="biglbl">Next 5 days</div>${nx.p90!=null?`<div class="range">Likely ${rng(nx.p10,nx.p90).replace('Under','under')} · confidence ${esc((r.confidence||'–').toLowerCase())}</div>`:''}
   <div class="chips">${[['next24',inch(r.hourly.slice(0,24).reduce((a,h)=>a+(h.snow||0),0)),'Next 24 hours'],['m:feels',(now.feels??'–')+'°','Feels like'],['m:wind',(now.wind??'–')+' mph',`${dir(now.wd)} wind, gusts ${now.gust??'–'}`],['m:snow_level',ft(now.sl),'Snow level'],['m:snow',inch(r.summary.so_far_today?.snow),'So far today']].map(([k,v,l])=>`<button type="button" class="chip" ${ti(k,today,null,ELEV)}><b>${v}</b>${l}</button>`).join('')}</div></div>
   <div class="side">${best?`<button type="button" class="callout" data-day="${best.date}"><small>Best day to ski this week</small><big>${best.date===today?'Today':dname(best.date)+' '+dnum(best.date)}</big>${inch(best.overnight)} overnight${best.powder?`, ${esc(best.powder.toLowerCase())} powder`:''} · gusts ${best.gust??'–'} mph</button>`:''}${heroCall(r,today)}${alerts}${travelAlert(r)}</div></div></div>`;
 }
+function heroDrive(r){const v=driveOf(r);return v?`<button type="button" class="hdrive" ${ti('start',null,r.id)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 6 3 11.5V18h2.5v-2h13v2H21v-6.5L18.5 6z" fill="currentColor"/><path d="M7 8h10l1.5 3.5h-13z" fill="#1b3a4a"/><circle cx="7" cy="13.7" r="1.1" fill="#1b3a4a"/><circle cx="17" cy="13.7" r="1.1" fill="#1b3a4a"/></svg><span><b>${hm(v[0])} drive</b> · ${v[1]} miles<small>from ${startName()} ›</small></span></button>`:''}
 function heroCall(r,today){const d=r.days.find(x=>x.date===today),c=callOf(r,d);return c?`<button type="button" class="hcall" ${ti('call',today,r.id)}>${callPill(r,d)}<span>Suggestion for today: ${callWhy(c)} ›</span></button>`:''}
 function alertWhen(a,r){
   if(!a.ends)return a.headline||'';
@@ -891,7 +895,7 @@ function infoFor(q){
   if(kind==='alert'){const a=r0.nws?.alerts?.[+arg];return a?{t:a.event,s:r0.name,h:alertHtml(a,r0)}:null}
   if(kind==='travel')return {t:'Travel notices',s:r0.name,h:`${travelHtml(r0)||'<p>Nothing posted nearby right now.</p>'}<p class="note">From the state road services, checked ${esc(stamp(ROADS.generated*1000))}. Covers roads within about ${Math.round(TRAVEL_KM*.6214)} miles of the resort, not your whole route.</p><p><a class="camlink" href="${esc(r0.links?.roads||'#cams')}" target="_blank" rel="noopener">Official road report ↗</a> <a class="camlink" href="#cams">Cameras</a></p>`};
   if(kind==='event'){const x=ROADS?.events?.[r0.id]?.[+arg];return x?{t:x.name,s:`${x.source} · ${miAway(x.km)} from ${r0.short}`,h:`<p><span class="fl ${x.lvl===3?'l2':'l1'}">${esc(x.note)}</span></p><p style="font-size:17px;font-weight:650">${esc(x.status)}</p><p class="note">${x.updated?`Updated ${esc(fromFeed(x.updated,r0))}. `:''}Check again right before you leave.</p><p><a class="camlink" href="${esc(x.link)}" target="_blank" rel="noopener">Official road report ↗</a></p>`}:null}
-  if(kind==='start')return startSheet();
+  if(kind==='start')return startSheet(r0);
   if(kind==='call'){
     const d=r0.days.find(x=>x.date===q.date),c=callOf(r0,d);if(!c)return null;
     return {t:'Go or no-go',s:`${r0.short} · ${longDay(r0,q.date)}`,h:`<div class="ibig">${callPill(r0,d)}</div><p style="font-size:17px;font-weight:650;margin-top:10px">${callWhy(c)}</p>${c.early?'<p class="stale">Five or more days out, so treat this as an early read.</p>':''}<p>This is a suggestion from fixed rules. It is there to back up your own call, not replace it.</p>
