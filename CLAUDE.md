@@ -167,6 +167,8 @@ All work is cloud-based: edit this repo from any device; nothing depends on a lo
   Colorado drive times: the start varies). OSRM times divided by 1.33. A visitor can set their own start; the
   lookup runs in their browser and only per-resort times are saved there. NEVER put a real start point in
   this repo, a commit message, a log or a URL of this site.
+  Each resort page shows the drive time at the top, beside the Favorite button (`heroDrive`); tapping it opens leave-by
+  times for the next 3 days. Colorado pages show none.
 - Model scorecard (2026-12-22): history.json keeps each model's forecast 1, 3 and 5 days ahead; days older than 4
   days are folded into monthly totals (`_models`). data.json `model_scores` is {resort: {month: {lead: {model:
   [days, total miss, total lean]}}}}. Only days with 1" or more measured or forecast count, gauges within 15 km
