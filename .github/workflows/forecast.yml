@@ -1,4 +1,4 @@
-# Builds data.json for every resort, checks it, saves the accuracy history, and deploys the site.
+# Builds data.json for every resort, checks it, saves the accuracy history, and deploys the site. Owner Edit.
 # Runs every 3 hours (off the busy top of the hour) and whenever you press "Run workflow". Times are UTC.
 name: Forecast
 on:
