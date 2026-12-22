@@ -89,7 +89,10 @@
   const fmtRel = t => { const h = Math.round((t * 1000 - Date.now()) / 36e5); return h === 0 ? 'now' : h > 0 ? (h < 48 ? `in ${h} h` : `in ${Math.round(h / 24)} days`) : (h > -48 ? `${-h} h ago` : `${Math.round(-h / 24)} days ago`); };
 
   const CSS = `.wxm{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);min-width:0}.wxm .stage{scroll-margin:120px 0 96px}.wxm *{min-width:0;box-sizing:border-box}.wxm .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.wxm .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.wxm .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin;margin:0;max-width:none}
+@media(min-width:700px){.wxm .chips{flex-wrap:wrap;overflow:visible}.wxm .chips button{flex:1 0 auto}}
+/* ten areas: two even rows of five where they fit */
+@media(min-width:960px){.wxm .chips[data-r=presets]:has(button:nth-child(10):last-child){display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}}
 .wxm button{font:inherit;font-size:14px;min-height:40px;padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap;flex:none}
 .wxm button[aria-pressed=true]{background:var(--wxa,#0d2f47);border-color:var(--wxa,#0d2f47);color:#fff;font-weight:600}
 .wxm button:focus-visible{outline:3px solid var(--wxa,#1f78b4);outline-offset:2px}
